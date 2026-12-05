@@ -32,6 +32,9 @@
 | [**mycode**](https://github.com/hunghg255/mycode) | A small, fast code editor in Zig with a native GPU-drawn UI: Git, terminal, search, previews, ~18 MB. |
 | [**myconnection**](https://github.com/hunghg255/myconnection) | Native desktop app for managing and connecting to VPS: saved hosts, SSH terminal, and SFTP / SCP / FTP file transfer, built on myzig. |
 | [**mydatabase**](https://github.com/hunghg255/mydatabase) | Native database client in Zig with pure-Zig drivers for PostgreSQL, MySQL, SQL Server, Redis, MongoDB and more, an AI assistant and an MCP server, built on myzig. |
+| [**napi-zig**](https://github.com/hunghg255/napi-zig) | Write Node.js native addons in plain Zig: the framework derives the bindings, the TypeScript declarations and the npm packaging. |
+| [**napi-zig-image**](https://github.com/hunghg255/napi-zig-image) | A port of `@napi-rs/image` to Zig with napi-zig: resize, filter and encode images to WebP, AVIF, JPEG and PNG, with a WebAssembly build. |
+| [**bm-pdf**](https://github.com/hunghg255/bm-pdf) | A rewrite of pdf-lib with a Zig PDF engine and napi-zig bindings (in progress). |
 
 <h2 align='center'> 📈 Code Activity Wakatime </h2>
 
