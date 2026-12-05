@@ -32,6 +32,7 @@
 | [**napi-zig**](https://github.com/hunghg255/napi-zig) | Write Node.js native addons in plain Zig: the framework derives the bindings, the TypeScript declarations and the npm packaging. |
 | [**napi-zig-image**](https://github.com/hunghg255/napi-zig-image) | A port of `@napi-rs/image` to Zig with napi-zig: resize, filter and encode images to WebP, AVIF, JPEG and PNG, with a WebAssembly build. |
 | [**bm-pdf**](https://github.com/hunghg255/bm-pdf) | A rewrite of pdf-lib with a Zig PDF engine and napi-zig bindings (in progress). |
+| [**bm-render**](https://github.com/hunghg255/bm-render) | A Zig library that turns node trees or HTML + CSS into PNG, JPEG, WebP, SVG, animations and PDF, as a Node.js native addon with a WebAssembly fallback for browsers and edge runtimes. |
 
 <h2 align='center'> 📈 Code Activity Wakatime </h2>
 
