@@ -13,10 +13,7 @@
     <span>learning</span> .
     <a href="https://hunghg.me">me</a> .
     <a href="https://blog.hunghg.me/blogs">blogs</a> .
-    <a href="https://npmstat.hunghg.me/">projects</a> .
-    <a href="https://twitter.com/hunghg255">X</a> .
-    <a href="https://wakatime.com/@hunghg255">wakatime</a> .
-    <a href="https://www.tiktok.com/@onlyfrontend">tiktok</a>
+    <a href="https://npmstat.hunghg.me/">projects</a>
   </samp>
 </p>
 </div>
