@@ -24,6 +24,7 @@ const DESCRIPTIONS = {
   mydatabase: 'Native database client with pure-Zig drivers.',
   myexplorer: 'Fast, native file explorer for Windows.',
   myport: 'See and manage the ports in use.',
+  ctun: 'Tunnel your local server to the world with Cloudflare, as a CLI or a desktop app.',
   'napi-zig': 'Write Node.js native addons in plain Zig.',
   'napi-zig-image': 'Image processing for Node.js, a port of @napi-rs/image.',
   'bm-pdf': 'pdf-lib rewritten with a Zig PDF engine.',
@@ -90,15 +91,19 @@ async function classifyRepos() {
         (repo.name === 'myzig' ? myzig : napiZig).push({ repo, pkg: null });
         return;
       }
+      const usesMyzig = (text) => /\.myzig\s*=/.test(text);
       const zon = await getRaw(repo.name, 'build.zig.zon');
-      const zig = zon || (await getRaw(repo.name, 'build.zig'));
+      // A repo whose main project is something else (a Node CLI, say) may
+      // keep its myzig app in desktop/.
+      const appZon = usesMyzig(zon) ? zon : await getRaw(repo.name, 'desktop/build.zig.zon');
+      const zig = zon || appZon || (await getRaw(repo.name, 'build.zig'));
       if (!zig) return;
       const pkgText = await getRaw(repo.name, 'package.json');
       let pkg = null;
       try {
         pkg = pkgText ? JSON.parse(pkgText) : null;
       } catch {}
-      if (/\.myzig\s*=/.test(zon)) myzig.push({ repo, pkg });
+      if (usesMyzig(appZon)) myzig.push({ repo, pkg });
       else if (/\.napi\s*=/.test(zon) || /napi/.test(pkgText)) napiZig.push({ repo, pkg });
     }),
   );
