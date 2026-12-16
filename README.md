@@ -31,6 +31,7 @@
 | [myconnection](https://github.com/hunghg255/myconnection) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myconnection?style=flat&label=stars&color=0a7bbb"> | SSH terminal and SFTP / SCP / FTP client for your VPS. |
 | [mydatabase](https://github.com/hunghg255/mydatabase) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/mydatabase?style=flat&label=stars&color=0a7bbb"> | Native database client with pure-Zig drivers. |
 | [myexplorer](https://github.com/hunghg255/myexplorer) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myexplorer?style=flat&label=stars&color=0a7bbb"> | Fast, native file explorer for Windows. |
+| [myport](https://github.com/hunghg255/myport) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myport?style=flat&label=stars&color=0a7bbb"> | See and manage the ports in use. |
 | [notes-markdown](https://github.com/hunghg255/notes-markdown) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/notes-markdown?style=flat&label=stars&color=0a7bbb"> | Local-first Markdown notes app, Obsidian-style. |
 
 ### ⚡ Libraries built with [napi-zig](https://github.com/hunghg255/napi-zig)
@@ -41,10 +42,11 @@
 | [bm-pdf](https://github.com/hunghg255/bm-pdf) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/bm-pdf?style=flat&label=stars&color=0a7bbb"> | pdf-lib rewritten with a Zig PDF engine. |
 | [bm-render](https://github.com/hunghg255/bm-render) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/bm-render?style=flat&label=stars&color=0a7bbb"> | Turn node trees or HTML + CSS into PNG, SVG and PDF. |
 | [napi-zig-image](https://github.com/hunghg255/napi-zig-image) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/napi-zig-image?style=flat&label=stars&color=0a7bbb"> | Image processing for Node.js, a port of @napi-rs/image. |
+| [napi-zig-system-ocr](https://github.com/hunghg255/napi-zig-system-ocr) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/napi-zig-system-ocr?style=flat&label=stars&color=0a7bbb"> | OCR via the system provided API (Vision on macOS, Windows.Media.Ocr on Windows) or Tesseract buil... |
 
 ### 📦 npm packages
 
-> ~147.3k weekly downloads across 142 packages. The 10 most downloaded last week ([all stats](https://npmstat.hunghg.me/)):
+> ~147.3k weekly downloads across 143 packages. The 10 most downloaded last week ([all stats](https://npmstat.hunghg.me/)):
 
 | Package | Weekly downloads | Description |
 |---|---|---|
