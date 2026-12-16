@@ -7,8 +7,9 @@ import { readFile, writeFile } from 'node:fs/promises';
 const USER = 'hunghg255';
 const README = new URL('../README.md', import.meta.url);
 const TOP_PACKAGES = 10;
-// npm download periods summed over every package, with their badge labels.
-const PERIODS = { 'last-day': 'daily', 'last-week': 'weekly', 'last-month': 'monthly', 'last-year': 'yearly' };
+// npm download totals over every package: badge label and number of days,
+// counted back from the last day npm has (as its last-day ... last-year do).
+const PERIODS = { daily: 1, weekly: 7, monthly: 30, yearly: 365 };
 // Only repos pushed within this many days are checked for myzig / napi-zig.
 const RECENT_DAYS = 400;
 
@@ -46,10 +47,11 @@ async function getJson(url, headers) {
     const res = await fetch(url, { headers });
     if (res.status === 404) return null;
     if (res.ok) return res.json();
-    if (attempt >= 3 || (res.status !== 429 && res.status < 500)) {
+    if (attempt >= 5 || (res.status !== 429 && res.status < 500)) {
       throw new Error(`${res.status} ${res.statusText}: ${url}`);
     }
-    await new Promise((r) => setTimeout(r, 2000 * attempt));
+    const retryAfter = Number(res.headers.get('retry-after')) || 0;
+    await new Promise((r) => setTimeout(r, Math.max(retryAfter * 1000, 5000 * attempt)));
   }
 }
 
@@ -129,19 +131,17 @@ async function npmPackages() {
   }
   const packages = names.filter((p) => !PLATFORM_PACKAGE.test(p.name));
 
-  const totals = {};
-  let weekly;
-  for (const period of Object.keys(PERIODS)) {
-    const downloads = await periodDownloads(
-      packages.map((p) => p.name),
-      period,
-    );
-    totals[period] = Object.values(downloads).reduce((sum, n) => sum + n, 0);
-    if (period === 'last-week') weekly = downloads;
-  }
+  const daily = await dailyDownloads(packages.map((p) => p.name));
+  const sumLast = (days, counts = []) => counts.slice(-days).reduce((sum, n) => sum + n, 0);
+  const totals = Object.fromEntries(
+    Object.entries(PERIODS).map(([label, days]) => [
+      label,
+      Object.values(daily).reduce((sum, counts) => sum + sumLast(days, counts), 0),
+    ]),
+  );
 
   const ranked = packages
-    .map((p) => ({ ...p, downloads: weekly[p.name] ?? 0 }))
+    .map((p) => ({ ...p, downloads: sumLast(PERIODS.weekly, daily[p.name]) }))
     .sort((a, b) => b.downloads - a.downloads);
   const top = ranked.slice(0, TOP_PACKAGES);
   await Promise.all(
@@ -156,21 +156,23 @@ async function npmPackages() {
   return { top, totals, count: packages.length };
 }
 
-// Downloads of each package over an npm period (last-day, last-week, ...).
-// The bulk endpoint takes up to 128 unscoped names; scoped ones go one by one.
-async function periodDownloads(names, period) {
-  const downloads = {};
+// Each package's downloads per day over the last year, oldest first, so one
+// request per package covers every period. The bulk endpoint takes up to 128
+// unscoped names; scoped ones go one by one, spaced out for npm's rate limit.
+async function dailyDownloads(names) {
+  const days = (res) => (res?.downloads ?? []).map((d) => d.downloads);
+  const daily = {};
   const unscoped = names.filter((name) => !name.startsWith('@'));
   for (let i = 0; i < unscoped.length; i += 128) {
     const chunk = unscoped.slice(i, i + 128);
-    const res = await getJson(`https://api.npmjs.org/downloads/point/${period}/${chunk.join(',')}`);
-    for (const name of chunk) downloads[name] = (chunk.length === 1 ? res : res?.[name])?.downloads ?? 0;
+    const res = await getJson(`https://api.npmjs.org/downloads/range/last-year/${chunk.join(',')}`);
+    for (const name of chunk) daily[name] = days(chunk.length === 1 ? res : res?.[name]);
   }
   for (const name of names.filter((name) => name.startsWith('@'))) {
-    const res = await getJson(`https://api.npmjs.org/downloads/point/${period}/${name}`);
-    downloads[name] = res?.downloads ?? 0;
+    daily[name] = days(await getJson(`https://api.npmjs.org/downloads/range/last-year/${name}`));
+    await new Promise((r) => setTimeout(r, 500));
   }
-  return downloads;
+  return daily;
 }
 
 const compact = (n) =>
@@ -210,11 +212,11 @@ function repoTable(list) {
 }
 
 function totalBadges(totals) {
-  return Object.entries(PERIODS)
+  return Object.keys(PERIODS)
     .map(
-      ([period, label]) =>
+      (label) =>
         `<img alt="${label} downloads" src="https://img.shields.io/badge/${label}-${encodeURIComponent(
-          compact(totals[period]),
+          compact(totals[label]),
         )}-0a7bbb?logo=npm">`,
     )
     .join(' ');
