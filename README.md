@@ -26,6 +26,7 @@
 | Project | Stars | Description |
 |---|---|---|
 | [myzig](https://github.com/hunghg255/myzig) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myzig?style=flat&label=stars&color=0a7bbb"> | Desktop apps in Zig, with native UI drawn on the GPU or a web frontend. |
+| [ctun](https://github.com/hunghg255/ctun) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/ctun?style=flat&label=stars&color=0a7bbb"> | Tunnel your local server to the world with Cloudflare, as a CLI or a desktop app. |
 | [windows-screenshot](https://github.com/hunghg255/windows-screenshot) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/windows-screenshot?style=flat&label=stars&color=0a7bbb"> | Screenshot and annotation tool for Windows. |
 | [my-monitor](https://github.com/hunghg255/my-monitor) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/my-monitor?style=flat&label=stars&color=0a7bbb"> | Activity monitor for Windows, with a panel in the taskbar. |
 | [myconnection](https://github.com/hunghg255/myconnection) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myconnection?style=flat&label=stars&color=0a7bbb"> | SSH terminal and SFTP / SCP / FTP client for your VPS. |
@@ -46,7 +47,9 @@
 
 ### 📦 npm packages
 
-> ~147.3k weekly downloads across 143 packages. The 10 most downloaded last week ([all stats](https://npmstat.hunghg.me/)):
+<img alt="daily downloads" src="https://img.shields.io/badge/daily-24.1k-0a7bbb?logo=npm"> <img alt="weekly downloads" src="https://img.shields.io/badge/weekly-147.3k-0a7bbb?logo=npm"> <img alt="monthly downloads" src="https://img.shields.io/badge/monthly-556.1k-0a7bbb?logo=npm"> <img alt="yearly downloads" src="https://img.shields.io/badge/yearly-7.2M-0a7bbb?logo=npm">
+
+> Downloads across 143 packages. The 10 most downloaded last week ([all stats](https://npmstat.hunghg.me/)):
 
 | Package | Weekly downloads | Description |
 |---|---|---|
