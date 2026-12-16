@@ -18,84 +18,46 @@
 </p>
 </div>
 
-<h2 align='center'>🚀 Latest projects</h2>
+<h2 align='center'>🚀 Projects</h2>
 
-| Project | Description |
-|---|---|
-| [**myzig**](https://github.com/hunghg255/myzig) | Desktop apps in Zig, with native UI drawn on the GPU or a web frontend. Single binaries of about 0.7 MB, zero dependencies. |
-| [**my-monitor**](https://github.com/hunghg255/my-monitor) | A small, smooth activity monitor for Windows with a panel in the taskbar's corner, built on myzig. |
-| [**notes-markdown**](https://github.com/hunghg255/notes-markdown) | Local-first Markdown notes app (Obsidian-style live preview, wiki links, graph, tasks), built on myzig + React. |
-| [**windows-screenshot**](https://github.com/hunghg255/windows-screenshot) | Screenshot tool for Windows with global shortcuts, region selection and an annotation editor, built on myzig. |
-| [**mycode**](https://github.com/hunghg255/mycode) | A small, fast code editor in Zig with a native GPU-drawn UI: Git, terminal, search, previews, ~18 MB. |
-| [**myconnection**](https://github.com/hunghg255/myconnection) | Native desktop app for managing and connecting to VPS: saved hosts, SSH terminal, and SFTP / SCP / FTP file transfer, built on myzig. |
-| [**mydatabase**](https://github.com/hunghg255/mydatabase) | Native database client in Zig with pure-Zig drivers for PostgreSQL, MySQL, SQL Server, Redis, MongoDB and more, an AI assistant and an MCP server, built on myzig. |
-| [**myport**](https://github.com/hunghg255/myport) | Management ports is running, built on myzig. |
-| [**napi-zig**](https://github.com/hunghg255/napi-zig) | Write Node.js native addons in plain Zig: the framework derives the bindings, the TypeScript declarations and the npm packaging. |
-| [**napi-zig-image**](https://github.com/hunghg255/napi-zig-image) | A port of `@napi-rs/image` to Zig with napi-zig: resize, filter and encode images to WebP, AVIF, JPEG and PNG, with a WebAssembly build. |
-| [**bm-pdf**](https://github.com/hunghg255/bm-pdf) | A rewrite of pdf-lib with a Zig PDF engine and napi-zig bindings (in progress). |
-| [**bm-render**](https://github.com/hunghg255/bm-render) | A Zig library that turns node trees or HTML + CSS into PNG, JPEG, WebP, SVG, animations and PDF, as a Node.js native addon with a WebAssembly fallback for browsers and edge runtimes. |
-| [**bm-pdf-view**](https://github.com/hunghg255/bm-pdf-view) | A PDF viewer for React, rendered by PDFium compiled to WebAssembly in a Web Worker: a headless core on npm plus React components from a shadcn registry. |
-| [**myexplorer**](https://github.com/hunghg255/myexplorer) | A fast, native Windows file explorer in Zig on myzig: tabs, dual pane, Git status overlays, Quick Look, virtual archives and NTFS search, drawn on the GPU. |
+<!-- projects:start -->
+### 🖥️ Apps built with [myzig](https://github.com/hunghg255/myzig)
 
-<h2 align='center'> 📈 Code Activity Wakatime </h2>
+| Project | Stars | Description |
+|---|---|---|
+| [myzig](https://github.com/hunghg255/myzig) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myzig?style=flat&label=stars&color=0a7bbb"> | Desktop apps in Zig, with native UI drawn on the GPU or a web frontend. |
+| [windows-screenshot](https://github.com/hunghg255/windows-screenshot) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/windows-screenshot?style=flat&label=stars&color=0a7bbb"> | Screenshot and annotation tool for Windows. |
+| [my-monitor](https://github.com/hunghg255/my-monitor) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/my-monitor?style=flat&label=stars&color=0a7bbb"> | Activity monitor for Windows, with a panel in the taskbar. |
+| [myconnection](https://github.com/hunghg255/myconnection) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myconnection?style=flat&label=stars&color=0a7bbb"> | SSH terminal and SFTP / SCP / FTP client for your VPS. |
+| [mydatabase](https://github.com/hunghg255/mydatabase) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/mydatabase?style=flat&label=stars&color=0a7bbb"> | Native database client with pure-Zig drivers. |
+| [myexplorer](https://github.com/hunghg255/myexplorer) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myexplorer?style=flat&label=stars&color=0a7bbb"> | Fast, native file explorer for Windows. |
+| [notes-markdown](https://github.com/hunghg255/notes-markdown) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/notes-markdown?style=flat&label=stars&color=0a7bbb"> | Local-first Markdown notes app, Obsidian-style. |
 
-<!-- <p align="center">
-<img
-	src="https://spotify-badge-hunghg255.vercel.app/api/now-playing.svg"
-	width="540"
-	height="52"
-/>
-</p> -->
+### ⚡ Libraries built with [napi-zig](https://github.com/hunghg255/napi-zig)
 
+| Project | Stars | Description |
+|---|---|---|
+| [napi-zig](https://github.com/hunghg255/napi-zig) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/napi-zig?style=flat&label=stars&color=0a7bbb"> | Write Node.js native addons in plain Zig. |
+| [bm-pdf](https://github.com/hunghg255/bm-pdf) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/bm-pdf?style=flat&label=stars&color=0a7bbb"> | pdf-lib rewritten with a Zig PDF engine. |
+| [bm-render](https://github.com/hunghg255/bm-render) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/bm-render?style=flat&label=stars&color=0a7bbb"> | Turn node trees or HTML + CSS into PNG, SVG and PDF. |
+| [napi-zig-image](https://github.com/hunghg255/napi-zig-image) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/napi-zig-image?style=flat&label=stars&color=0a7bbb"> | Image processing for Node.js, a port of @napi-rs/image. |
 
+### 📦 npm packages
 
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-8%2C387%20hrs%2056%20mins-blue?style=flat)
+> ~147.3k weekly downloads across 142 packages. The 10 most downloaded last week ([all stats](https://npmstat.hunghg.me/)):
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-640%20hrs%2038%20mins-blue?style=flat)
+| Package | Weekly downloads | Description |
+|---|---|---|
+| [`quill-resize-image`](https://www.npmjs.com/package/quill-resize-image) | <img alt="downloads" src="https://img.shields.io/badge/downloads-32.6k%2Fweek-4c1"> | A library resize image for Quill editor. |
+| [`reactjs-signal`](https://www.npmjs.com/package/reactjs-signal) | <img alt="downloads" src="https://img.shields.io/badge/downloads-24.7k%2Fweek-4c1"> | Share Store State with Signal Pattern |
+| [`easydrawer`](https://www.npmjs.com/package/easydrawer) | <img alt="downloads" src="https://img.shields.io/badge/downloads-23.9k%2Fweek-4c1"> |  |
+| [`reactjs-tiptap-editor`](https://www.npmjs.com/package/reactjs-tiptap-editor) | <img alt="downloads" src="https://img.shields.io/badge/downloads-21.1k%2Fweek-4c1"> | A modern WYSIWYG rich text editor based on tiptap and shadcn ui for React |
+| [`prism-code-editor-lightweight`](https://www.npmjs.com/package/prism-code-editor-lightweight) | <img alt="downloads" src="https://img.shields.io/badge/downloads-12.9k%2Fweek-4c1"> | Lightweight, extensible code editor component for the web using Prism |
+| [`reactjs-otp-input`](https://www.npmjs.com/package/reactjs-otp-input) | <img alt="downloads" src="https://img.shields.io/badge/downloads-9.8k%2Fweek-4c1"> | A fully customizable, one-time password input component for the web built with React |
+| [`floating-ui`](https://www.npmjs.com/package/floating-ui) | <img alt="downloads" src="https://img.shields.io/badge/downloads-4.3k%2Fweek-4c1"> | Easy Tooltips, dropdowns, menus & popovers using floating-ui |
+| [`git-scm-hooks`](https://www.npmjs.com/package/git-scm-hooks) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.4k%2Fweek-4c1"> | A script to verify the commit message format. |
+| [`unreadconfig`](https://www.npmjs.com/package/unreadconfig) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.3k%2Fweek-4c1"> | A tiny JavaScript library read config file |
+| [`contributorkit`](https://www.npmjs.com/package/contributorkit) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.1k%2Fweek-4c1"> | Toolkit for generating contributors images |
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-392.65%20million%20lines%20of%20code-blue?style=flat)
-
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                48433 commits       ████████░░░░░░░░░░░░░░░░░   32.46 % 
-🌆 Daytime                65567 commits       ███████████░░░░░░░░░░░░░░   43.94 % 
-🌃 Evening                28516 commits       █████░░░░░░░░░░░░░░░░░░░░   19.11 % 
-🌙 Night                  6710 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
-```
-📅 **I'm Most Productive on Thursday** 
-
-```text
-Monday                   25795 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
-Tuesday                  24309 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.29 % 
-Wednesday                29876 commits       █████░░░░░░░░░░░░░░░░░░░░   20.02 % 
-Thursday                 32046 commits       █████░░░░░░░░░░░░░░░░░░░░   21.47 % 
-Friday                   24455 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
-Saturday                 7430 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.98 % 
-Sunday                   5315 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-
- Last Updated on 14/12/2026 13:19:10 UTC
-<!--END_SECTION:waka-->
-
-
-
+<sub>Updated 2026-12-16, every Monday.</sub>
+<!-- projects:end -->
