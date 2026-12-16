@@ -1,12 +1,14 @@
 // Rewrites the projects block of README.md (between the projects:start and
 // projects:end markers): repos built on myzig, libraries built on napi-zig,
-// and the 10 most downloaded npm packages of the past week.
+// and npm downloads: daily to yearly totals, and the 10 most downloaded packages of the past week.
 // Run by .github/workflows/update-readme.yml every Monday; needs Node 18+.
 import { readFile, writeFile } from 'node:fs/promises';
 
 const USER = 'hunghg255';
 const README = new URL('../README.md', import.meta.url);
 const TOP_PACKAGES = 10;
+// npm download periods summed over every package, with their badge labels.
+const PERIODS = { 'last-day': 'daily', 'last-week': 'weekly', 'last-month': 'monthly', 'last-year': 'yearly' };
 // Only repos pushed within this many days are checked for myzig / napi-zig.
 const RECENT_DAYS = 400;
 
@@ -22,6 +24,7 @@ const DESCRIPTIONS = {
   mydatabase: 'Native database client with pure-Zig drivers.',
   myexplorer: 'Fast, native file explorer for Windows.',
   myport: 'See and manage the ports in use.',
+  ctun: 'Tunnel your local server to the world with Cloudflare, as a CLI or a desktop app.',
   'napi-zig': 'Write Node.js native addons in plain Zig.',
   'napi-zig-image': 'Image processing for Node.js, a port of @napi-rs/image.',
   'bm-pdf': 'pdf-lib rewritten with a Zig PDF engine.',
@@ -88,15 +91,19 @@ async function classifyRepos() {
         (repo.name === 'myzig' ? myzig : napiZig).push({ repo, pkg: null });
         return;
       }
+      const usesMyzig = (text) => /\.myzig\s*=/.test(text);
       const zon = await getRaw(repo.name, 'build.zig.zon');
-      const zig = zon || (await getRaw(repo.name, 'build.zig'));
+      // A repo whose main project is something else (a Node CLI, say) may
+      // keep its myzig app in desktop/.
+      const appZon = usesMyzig(zon) ? zon : await getRaw(repo.name, 'desktop/build.zig.zon');
+      const zig = zon || appZon || (await getRaw(repo.name, 'build.zig'));
       if (!zig) return;
       const pkgText = await getRaw(repo.name, 'package.json');
       let pkg = null;
       try {
         pkg = pkgText ? JSON.parse(pkgText) : null;
       } catch {}
-      if (/\.myzig\s*=/.test(zon)) myzig.push({ repo, pkg });
+      if (usesMyzig(appZon)) myzig.push({ repo, pkg });
       else if (/\.napi\s*=/.test(zon) || /napi/.test(pkgText)) napiZig.push({ repo, pkg });
     }),
   );
@@ -122,23 +129,20 @@ async function npmPackages() {
   }
   const packages = names.filter((p) => !PLATFORM_PACKAGE.test(p.name));
 
-  // The bulk endpoint takes up to 128 unscoped names; scoped ones go one by one.
-  const downloads = {};
-  const unscoped = packages.filter((p) => !p.name.startsWith('@')).map((p) => p.name);
-  for (let i = 0; i < unscoped.length; i += 128) {
-    const chunk = unscoped.slice(i, i + 128);
-    const res = await getJson(`https://api.npmjs.org/downloads/point/last-week/${chunk.join(',')}`);
-    for (const name of chunk) downloads[name] = (chunk.length === 1 ? res : res?.[name])?.downloads ?? 0;
-  }
-  for (const p of packages.filter((p) => p.name.startsWith('@'))) {
-    const res = await getJson(`https://api.npmjs.org/downloads/point/last-week/${p.name}`);
-    downloads[p.name] = res?.downloads ?? 0;
+  const totals = {};
+  let weekly;
+  for (const period of Object.keys(PERIODS)) {
+    const downloads = await periodDownloads(
+      packages.map((p) => p.name),
+      period,
+    );
+    totals[period] = Object.values(downloads).reduce((sum, n) => sum + n, 0);
+    if (period === 'last-week') weekly = downloads;
   }
 
   const ranked = packages
-    .map((p) => ({ ...p, downloads: downloads[p.name] ?? 0 }))
+    .map((p) => ({ ...p, downloads: weekly[p.name] ?? 0 }))
     .sort((a, b) => b.downloads - a.downloads);
-  const total = ranked.reduce((sum, p) => sum + p.downloads, 0);
   const top = ranked.slice(0, TOP_PACKAGES);
   await Promise.all(
     top.map(async (p) => {
@@ -149,7 +153,24 @@ async function npmPackages() {
       }
     }),
   );
-  return { top, total, count: packages.length };
+  return { top, totals, count: packages.length };
+}
+
+// Downloads of each package over an npm period (last-day, last-week, ...).
+// The bulk endpoint takes up to 128 unscoped names; scoped ones go one by one.
+async function periodDownloads(names, period) {
+  const downloads = {};
+  const unscoped = names.filter((name) => !name.startsWith('@'));
+  for (let i = 0; i < unscoped.length; i += 128) {
+    const chunk = unscoped.slice(i, i + 128);
+    const res = await getJson(`https://api.npmjs.org/downloads/point/${period}/${chunk.join(',')}`);
+    for (const name of chunk) downloads[name] = (chunk.length === 1 ? res : res?.[name])?.downloads ?? 0;
+  }
+  for (const name of names.filter((name) => name.startsWith('@'))) {
+    const res = await getJson(`https://api.npmjs.org/downloads/point/${period}/${name}`);
+    downloads[name] = res?.downloads ?? 0;
+  }
+  return downloads;
 }
 
 const compact = (n) =>
@@ -188,6 +209,17 @@ function repoTable(list) {
   return ['| Project | Stars | Description |', '|---|---|---|', ...rows].join('\n');
 }
 
+function totalBadges(totals) {
+  return Object.entries(PERIODS)
+    .map(
+      ([period, label]) =>
+        `<img alt="${label} downloads" src="https://img.shields.io/badge/${label}-${encodeURIComponent(
+          compact(totals[period]),
+        )}-0a7bbb?logo=npm">`,
+    )
+    .join(' ');
+}
+
 function packageTable(top) {
   const rows = top.map((p) => {
     const badge = `<img alt="downloads" src="https://img.shields.io/badge/downloads-${encodeURIComponent(
@@ -212,7 +244,9 @@ ${repoTable(napiZig)}
 
 ### 📦 npm packages
 
-> ~${compact(npm.total)} weekly downloads across ${npm.count} packages. The ${TOP_PACKAGES} most downloaded last week ([all stats](https://npmstat.hunghg.me/)):
+${totalBadges(npm.totals)}
+
+> Downloads across ${npm.count} packages. The ${TOP_PACKAGES} most downloaded last week ([all stats](https://npmstat.hunghg.me/)):
 
 ${packageTable(npm.top)}
 
