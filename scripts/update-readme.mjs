@@ -26,6 +26,7 @@ const DESCRIPTIONS = {
   'napi-zig-image': 'Image processing for Node.js, a port of @napi-rs/image.',
   'bm-pdf': 'pdf-lib rewritten with a Zig PDF engine.',
   'bm-render': 'Turn node trees or HTML + CSS into PNG, SVG and PDF.',
+  'napi-zig-system-ocr': 'OCR with the system engine (Vision, Windows.Media.Ocr) or Tesseract in WebAssembly.',
 };
 
 // Prebuilt per-platform binaries of a package, not packages of their own.

@@ -42,7 +42,7 @@
 | [bm-pdf](https://github.com/hunghg255/bm-pdf) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/bm-pdf?style=flat&label=stars&color=0a7bbb"> | pdf-lib rewritten with a Zig PDF engine. |
 | [bm-render](https://github.com/hunghg255/bm-render) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/bm-render?style=flat&label=stars&color=0a7bbb"> | Turn node trees or HTML + CSS into PNG, SVG and PDF. |
 | [napi-zig-image](https://github.com/hunghg255/napi-zig-image) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/napi-zig-image?style=flat&label=stars&color=0a7bbb"> | Image processing for Node.js, a port of @napi-rs/image. |
-| [napi-zig-system-ocr](https://github.com/hunghg255/napi-zig-system-ocr) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/napi-zig-system-ocr?style=flat&label=stars&color=0a7bbb"> | OCR via the system provided API (Vision on macOS, Windows.Media.Ocr on Windows) or Tesseract buil... |
+| [napi-zig-system-ocr](https://github.com/hunghg255/napi-zig-system-ocr) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/napi-zig-system-ocr?style=flat&label=stars&color=0a7bbb"> | OCR with the system engine (Vision, Windows.Media.Ocr) or Tesseract in WebAssembly. |
 
 ### 📦 npm packages
 
