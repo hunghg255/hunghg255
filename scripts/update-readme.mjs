@@ -13,6 +13,14 @@ const PERIODS = { daily: 1, weekly: 7, monthly: 30, yearly: 365 };
 // Only repos pushed within this many days are checked for myzig / napi-zig.
 const RECENT_DAYS = 400;
 
+// Apps on myzig outside this account, always listed under myzig as they are.
+const EXTRA_MYZIG = [
+  {
+    full_name: 'BM-Hospital/bm-relay',
+    description: 'Desktop app for coding agents (Claude Code, Codex, Gemini CLI...) over ACP.',
+  },
+];
+
 // Short descriptions shown in the tables, by repo or npm package name. A repo
 // missing here falls back to its GitHub description, then its package.json's;
 // a package to its npm description, then the first sentence of its README.
@@ -117,6 +125,10 @@ async function classifyRepos() {
         b.repo.stargazers_count - a.repo.stargazers_count ||
         a.repo.name.localeCompare(b.repo.name),
     );
+  for (const { full_name, description } of EXTRA_MYZIG) {
+    const name = full_name.split('/')[1];
+    myzig.push({ repo: { name, full_name, description, html_url: `https://github.com/${full_name}`, stargazers_count: 0 } });
+  }
   return { myzig: order(myzig, 'myzig'), napiZig: order(napiZig, 'napi-zig') };
 }
 
@@ -205,7 +217,7 @@ function firstSentence(readme = '') {
 function repoTable(list) {
   const rows = list.map(({ repo, pkg }) => {
     const desc = DESCRIPTIONS[repo.name] ?? plain(repo.description || pkg?.description);
-    const stars = `<img alt="stars" src="https://img.shields.io/github/stars/${USER}/${repo.name}?style=flat&label=stars&color=0a7bbb">`;
+    const stars = `<img alt="stars" src="https://img.shields.io/github/stars/${repo.full_name}?style=flat&label=stars&color=0a7bbb">`;
     return `| [${repo.name}](${repo.html_url}) | ${stars} | ${desc} |`;
   });
   return ['| Project | Stars | Description |', '|---|---|---|', ...rows].join('\n');
