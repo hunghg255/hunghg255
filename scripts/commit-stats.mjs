@@ -1,5 +1,6 @@
 // Counts commits per year, from the year the GitHub account was created until
-// now, and draws them as an SVG bar chart in a light and a dark version.
+// now, and draws them as an SVG bar chart in a light and a dark version. A
+// second card (habits-card.mjs) shows streaks and the busiest weekday.
 //
 //   GH_TOKEN=... node scripts/commit-stats.mjs
 //   COMMITS_JSON=sample.json node scripts/commit-stats.mjs   # render from a file
@@ -8,6 +9,7 @@
 // Private commits are counted only when the token belongs to the account.
 
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
+import { habits, renderHabits } from './habits-card.mjs'
 
 const USER = 'hunghg255'
 const OUT_DIR = new URL('../assets/', import.meta.url)
@@ -50,7 +52,7 @@ async function fetchCounts() {
   const parts = []
   for (let year = first; year <= last; year++) {
     const to = year === last ? now.toISOString() : `${year}-12-31T23:59:59Z`
-    parts.push(`y${year}: contributionsCollection(from: "${year}-01-01T00:00:00Z", to: "${to}") { totalCommitContributions }`)
+    parts.push(`y${year}: contributionsCollection(from: "${year}-01-01T00:00:00Z", to: "${to}") { totalCommitContributions contributionCalendar { weeks { contributionDays { date contributionCount } } } }`)
   }
   const data = await graphql(`{ user(login: "${USER}") { ${parts.join('\n')} } }`)
   return {
@@ -59,6 +61,11 @@ async function fetchCounts() {
       year: Number(key.slice(1)),
       commits: value.totalCommitContributions,
     })),
+    days: Object.values(data.user).flatMap((value) =>
+      value.contributionCalendar.weeks.flatMap((w) =>
+        w.contributionDays.map((d) => ({ date: d.date, count: d.contributionCount })),
+      ),
+    ),
   }
 }
 
@@ -180,3 +187,11 @@ for (const [name, theme] of Object.entries(THEMES)) {
   await writeFile(new URL(`commits-${name}.svg`, OUT_DIR), render(data, theme, updated))
 }
 console.log(data.years.map((d) => `${d.year}: ${d.commits}`).join('\n'))
+
+if (data.days) {
+  const h = habits(data.days, updated)
+  for (const [name, theme] of Object.entries(THEMES)) {
+    await writeFile(new URL(`habits-${name}.svg`, OUT_DIR), renderHabits(h, theme, USER))
+  }
+  console.log(`streak ${h.current.length}, longest ${h.longest.length}, active ${h.active}, weekdays ${h.weekdays}`)
+}
