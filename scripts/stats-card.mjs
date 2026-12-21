@@ -132,7 +132,15 @@ function languageTile(repos, p, x, y, w, h, year) {
     ${legend}`, 0.32)
 }
 
-export function renderCard({ createdAt, name, avatar, years, review, ai }, h, theme, { user, updated, palette = 'citrus' }) {
+function aiStrip(ai, p, style, x, y, w, h) {
+  const c =
+    style === 'dark'
+      ? { text: p.text, muted: p.muted, accent: p === PAGE.dark ? T[0] : p.text, bg: p.tile, colors: [T[0], T[1], T[2], T[3], T[4]] }
+      : { text: INK, muted: INK, accent: INK, bg: T[4], colors: [T[0], '#ffffff', T[1], T[3], T[2]] }
+  return tile(x, y, w, h, style === 'dark' ? p.tile : T[4], aiTile(ai, w, h, c, label, big), 0.36)
+}
+
+export function renderCard({ createdAt, name, avatar, years, review, ai }, h, theme, { user, updated, palette = 'citrus', aiStyle = 'dark' }) {
   T = PALETTES[palette]
   PALETTE = [...T, '#8a8a93']
   const p = PAGE[theme]
@@ -213,7 +221,7 @@ export function renderCard({ createdAt, name, avatar, years, review, ai }, h, th
   ${yearTile(years, p, PAD, y2, wYears, r2)}
   ${repoTile(repos, p, xRepos, y2, wSide, r2, year)}
   ${languageTile(repos, p, xLangs, y2, wSide, r2, year)}
-  ${showAi ? tile(PAD, y3, gridW, r3, T[4], aiTile(ai, gridW, r3, INK, label, big), 0.36) : ''}
+  ${showAi ? aiStrip(ai, p, aiStyle, PAD, y3, gridW, r3) : ''}
 </svg>
 `
 }
