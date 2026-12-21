@@ -17,17 +17,6 @@ import { renderCard } from './stats-card.mjs'
 const USER = 'hunghg255'
 const OUT_DIR = new URL('../assets/', import.meta.url)
 
-const THEMES = {
-  light: {
-    bg: '#ffffff', border: '#d0d7de', text: '#1f2328', muted: '#59636e', grid: '#eaeef2',
-    from: '#9be9a8', to: '#216e39', current: '#40c463',
-  },
-  dark: {
-    bg: '#0d1117', border: '#30363d', text: '#e6edf3', muted: '#9198a1', grid: '#21262d',
-    from: '#0e4429', to: '#39d353', current: '#26a641',
-  },
-}
-
 async function graphql(query) {
   const token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN
   if (!token) throw new Error('GH_TOKEN or GITHUB_TOKEN is required')
@@ -81,8 +70,8 @@ const data = process.env.COMMITS_JSON
 const updated = new Date().toISOString().slice(0, 10)
 const h = habits(data.days, updated)
 await mkdir(OUT_DIR, { recursive: true })
-for (const [name, theme] of Object.entries(THEMES)) {
-  await writeFile(new URL(`stats-${name}.svg`, OUT_DIR), renderCard(data, h, theme, { user: USER, updated }))
+for (const theme of ['light', 'dark']) {
+  await writeFile(new URL(`stats-${theme}.svg`, OUT_DIR), renderCard(data, h, theme, { user: USER, updated }))
 }
 console.log(data.years.map((d) => `${d.year}: ${d.commits}`).join(', '))
 console.log(`streak ${h.current.length}, longest ${h.longest.length}, active ${h.active}, weekdays ${h.weekdays}`)
