@@ -28,13 +28,15 @@
 | [myzig](https://github.com/hunghg255/myzig) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myzig?style=flat&label=stars&color=0a7bbb"> | Desktop apps in Zig, with native UI drawn on the GPU or a web frontend. |
 | [ctun](https://github.com/hunghg255/ctun) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/ctun?style=flat&label=stars&color=0a7bbb"> | Tunnel your local server to the world with Cloudflare, as a CLI or a desktop app. |
 | [windows-screenshot](https://github.com/hunghg255/windows-screenshot) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/windows-screenshot?style=flat&label=stars&color=0a7bbb"> | Screenshot and annotation tool for Windows. |
+| [mycode](https://github.com/hunghg255/mycode) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/mycode?style=flat&label=stars&color=0a7bbb"> | Small, fast code editor with a native GPU-drawn UI. |
 | [my-monitor](https://github.com/hunghg255/my-monitor) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/my-monitor?style=flat&label=stars&color=0a7bbb"> | Activity monitor for Windows, with a panel in the taskbar. |
 | [myconnection](https://github.com/hunghg255/myconnection) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myconnection?style=flat&label=stars&color=0a7bbb"> | SSH terminal and SFTP / SCP / FTP client for your VPS. |
 | [mydatabase](https://github.com/hunghg255/mydatabase) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/mydatabase?style=flat&label=stars&color=0a7bbb"> | Native database client with pure-Zig drivers. |
 | [myexplorer](https://github.com/hunghg255/myexplorer) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myexplorer?style=flat&label=stars&color=0a7bbb"> | Fast, native file explorer for Windows. |
 | [myport](https://github.com/hunghg255/myport) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myport?style=flat&label=stars&color=0a7bbb"> | See and manage the ports in use. |
-| [notes-markdown](https://github.com/hunghg255/notes-markdown) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/notes-markdown?style=flat&label=stars&color=0a7bbb"> | Local-first Markdown notes app, Obsidian-style. |
 | [bm-relay](https://github.com/BM-Hospital/bm-relay) | <img alt="stars" src="https://img.shields.io/github/stars/BM-Hospital/bm-relay?style=flat&label=stars&color=0a7bbb"> | Desktop app for coding agents (Claude Code, Codex, Gemini CLI...) over ACP. |
+| [myobs](https://github.com/hunghg255/myobs) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myobs?style=flat&label=stars&color=0a7bbb"> |  |
+| [notes-markdown](https://github.com/hunghg255/notes-markdown) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/notes-markdown?style=flat&label=stars&color=0a7bbb"> | Local-first Markdown notes app, Obsidian-style. |
 
 ### ⚡ Libraries built with [napi-zig](https://github.com/hunghg255/napi-zig)
 
@@ -45,25 +47,26 @@
 | [bm-render](https://github.com/hunghg255/bm-render) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/bm-render?style=flat&label=stars&color=0a7bbb"> | Turn node trees or HTML + CSS into PNG, SVG and PDF. |
 | [napi-zig-image](https://github.com/hunghg255/napi-zig-image) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/napi-zig-image?style=flat&label=stars&color=0a7bbb"> | Image processing for Node.js, a port of @napi-rs/image. |
 | [napi-zig-system-ocr](https://github.com/hunghg255/napi-zig-system-ocr) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/napi-zig-system-ocr?style=flat&label=stars&color=0a7bbb"> | OCR with the system engine (Vision, Windows.Media.Ocr) or Tesseract in WebAssembly. |
+| [bm-pdf-view](https://github.com/hunghg255/bm-pdf-view) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/bm-pdf-view?style=flat&label=stars&color=0a7bbb"> | PDF viewer for React, rendered by PDFium in WebAssembly. |
 
 ### 📦 npm packages
 
-<img alt="daily downloads" src="https://img.shields.io/badge/daily-24.1k-0a7bbb?logo=npm"> <img alt="weekly downloads" src="https://img.shields.io/badge/weekly-147.3k-0a7bbb?logo=npm"> <img alt="monthly downloads" src="https://img.shields.io/badge/monthly-556.1k-0a7bbb?logo=npm"> <img alt="yearly downloads" src="https://img.shields.io/badge/yearly-7.2M-0a7bbb?logo=npm">
+<img alt="daily downloads" src="https://img.shields.io/badge/daily-18.3k-0a7bbb?logo=npm"> <img alt="weekly downloads" src="https://img.shields.io/badge/weekly-163k-0a7bbb?logo=npm"> <img alt="monthly downloads" src="https://img.shields.io/badge/monthly-583.9k-0a7bbb?logo=npm"> <img alt="yearly downloads" src="https://img.shields.io/badge/yearly-7.3M-0a7bbb?logo=npm">
 
-> Downloads across 143 packages. The 10 most downloaded last week ([all stats](https://npmstat.hunghg.me/)):
+> Downloads across 146 packages. The 10 most downloaded last week ([all stats](https://npmstat.hunghg.me/)):
 
 | Package | Weekly downloads | Description |
 |---|---|---|
-| [`quill-resize-image`](https://www.npmjs.com/package/quill-resize-image) | <img alt="downloads" src="https://img.shields.io/badge/downloads-32.6k%2Fweek-4c1"> | A library resize image for Quill editor. |
-| [`reactjs-signal`](https://www.npmjs.com/package/reactjs-signal) | <img alt="downloads" src="https://img.shields.io/badge/downloads-24.7k%2Fweek-4c1"> | Share Store State with Signal Pattern |
-| [`easydrawer`](https://www.npmjs.com/package/easydrawer) | <img alt="downloads" src="https://img.shields.io/badge/downloads-23.9k%2Fweek-4c1"> |  |
-| [`reactjs-tiptap-editor`](https://www.npmjs.com/package/reactjs-tiptap-editor) | <img alt="downloads" src="https://img.shields.io/badge/downloads-21.1k%2Fweek-4c1"> | A modern WYSIWYG rich text editor based on tiptap and shadcn ui for React |
-| [`prism-code-editor-lightweight`](https://www.npmjs.com/package/prism-code-editor-lightweight) | <img alt="downloads" src="https://img.shields.io/badge/downloads-12.9k%2Fweek-4c1"> | Lightweight, extensible code editor component for the web using Prism |
-| [`reactjs-otp-input`](https://www.npmjs.com/package/reactjs-otp-input) | <img alt="downloads" src="https://img.shields.io/badge/downloads-9.8k%2Fweek-4c1"> | A fully customizable, one-time password input component for the web built with React |
-| [`floating-ui`](https://www.npmjs.com/package/floating-ui) | <img alt="downloads" src="https://img.shields.io/badge/downloads-4.3k%2Fweek-4c1"> | Easy Tooltips, dropdowns, menus & popovers using floating-ui |
-| [`git-scm-hooks`](https://www.npmjs.com/package/git-scm-hooks) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.4k%2Fweek-4c1"> | A script to verify the commit message format. |
-| [`unreadconfig`](https://www.npmjs.com/package/unreadconfig) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.3k%2Fweek-4c1"> | A tiny JavaScript library read config file |
+| [`quill-resize-image`](https://www.npmjs.com/package/quill-resize-image) | <img alt="downloads" src="https://img.shields.io/badge/downloads-30.3k%2Fweek-4c1"> | A library resize image for Quill editor. |
+| [`reactjs-signal`](https://www.npmjs.com/package/reactjs-signal) | <img alt="downloads" src="https://img.shields.io/badge/downloads-27.7k%2Fweek-4c1"> | Share Store State with Signal Pattern |
+| [`easydrawer`](https://www.npmjs.com/package/easydrawer) | <img alt="downloads" src="https://img.shields.io/badge/downloads-26.5k%2Fweek-4c1"> |  |
+| [`reactjs-tiptap-editor`](https://www.npmjs.com/package/reactjs-tiptap-editor) | <img alt="downloads" src="https://img.shields.io/badge/downloads-24.6k%2Fweek-4c1"> | A modern WYSIWYG rich text editor based on tiptap and shadcn ui for React |
+| [`prism-code-editor-lightweight`](https://www.npmjs.com/package/prism-code-editor-lightweight) | <img alt="downloads" src="https://img.shields.io/badge/downloads-15.2k%2Fweek-4c1"> | Lightweight, extensible code editor component for the web using Prism |
+| [`reactjs-otp-input`](https://www.npmjs.com/package/reactjs-otp-input) | <img alt="downloads" src="https://img.shields.io/badge/downloads-12k%2Fweek-4c1"> | A fully customizable, one-time password input component for the web built with React |
+| [`floating-ui`](https://www.npmjs.com/package/floating-ui) | <img alt="downloads" src="https://img.shields.io/badge/downloads-7.5k%2Fweek-4c1"> | Easy Tooltips, dropdowns, menus & popovers using floating-ui |
+| [`git-scm-hooks`](https://www.npmjs.com/package/git-scm-hooks) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.2k%2Fweek-4c1"> | A script to verify the commit message format. |
+| [`unreadconfig`](https://www.npmjs.com/package/unreadconfig) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.2k%2Fweek-4c1"> | A tiny JavaScript library read config file |
 | [`contributorkit`](https://www.npmjs.com/package/contributorkit) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.1k%2Fweek-4c1"> | Toolkit for generating contributors images |
 
-<sub>Updated 2026-12-16, every Monday.</sub>
+<sub>Updated 2026-12-21, every Monday.</sub>
 <!-- projects:end -->
