@@ -1,7 +1,7 @@
 // Reads the contribution graph since the GitHub account was created and draws
 // one stats card (stats-card.mjs) in a light and a dark version: commits per
 // year, streaks and the busiest weekday (habits.mjs), and this year's top
-// repositories and languages (review.mjs).
+// repositories and languages (review.mjs), and commits made with AI (ai.mjs).
 //
 //   GH_TOKEN=... node scripts/commit-stats.mjs
 //   COMMITS_JSON=sample.json node scripts/commit-stats.mjs   # render from a file
@@ -10,6 +10,7 @@
 // Private commits are counted only when the token belongs to the account.
 
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
+import { aiCommits } from './ai.mjs'
 import { habits } from './habits.mjs'
 import { REVIEW_QUERY, reviewData } from './review.mjs'
 import { renderCard } from './stats-card.mjs'
@@ -66,6 +67,7 @@ async function fetchCounts() {
     name: user.name,
     avatar: await dataUri(user.avatarUrl),
     review: reviewData(review, USER),
+    ai: await aiCommits(USER, last, process.env.GH_TOKEN || process.env.GITHUB_TOKEN),
     years: Object.entries(data.user).map(([key, value]) => ({
       year: Number(key.slice(1)),
       commits: value.totalCommitContributions,
@@ -90,4 +92,5 @@ for (const theme of ['light', 'dark']) {
 }
 console.log(data.years.map((d) => `${d.year}: ${d.commits}`).join(', '))
 console.log(`streak ${h.current.length}, longest ${h.longest.length}, active ${h.active}, weekdays ${h.weekdays}`)
+console.log(JSON.stringify(data.ai))
 console.log((data.review ?? []).slice(0, 5).map((r) => `${r.name ?? 'private'}: ${r.commits}`).join(', '))

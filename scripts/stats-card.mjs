@@ -1,11 +1,12 @@
 // One "bento" SVG card: avatar and name, colored tiles with the headline
-// numbers, commits per year, this year's top repositories and its languages.
+// numbers, commits per year, this year's top repositories and its languages,
+// and a strip with this year's AI-assisted commits.
 
 import { WEEKDAYS } from './habits.mjs'
 import { languages } from './review.mjs'
+import { aiTile } from './ai-tile.mjs'
 
 const W = 1200
-const H = 632
 const PAD = 40
 const GAP = 16
 
@@ -131,7 +132,7 @@ function languageTile(repos, p, x, y, w, h, year) {
     ${legend}`, 0.32)
 }
 
-export function renderCard({ createdAt, name, avatar, years, review }, h, theme, { user, updated, palette = 'citrus' }) {
+export function renderCard({ createdAt, name, avatar, years, review, ai }, h, theme, { user, updated, palette = 'citrus' }) {
   T = PALETTES[palette]
   PALETTE = [...T, '#8a8a93']
   const p = PAGE[theme]
@@ -146,7 +147,11 @@ export function renderCard({ createdAt, name, avatar, years, review }, h, theme,
   const y1 = 136
   const r1 = 190
   const y2 = y1 + r1 + GAP
-  const r2 = H - PAD - y2
+  const r2 = 250
+  const y3 = y2 + r2 + GAP
+  const r3 = 140
+  const showAi = ai && ai.total > 0
+  const H = (showAi ? y3 + r3 : y2 + r2) + PAD
   // Row 1: commits, streak, active days, best day. Row 2: years, repos, languages.
   const w1 = [372, 268, 232]
   w1.push(gridW - w1.reduce((a, b) => a + b, 0) - GAP * 3)
@@ -208,6 +213,7 @@ export function renderCard({ createdAt, name, avatar, years, review }, h, theme,
   ${yearTile(years, p, PAD, y2, wYears, r2)}
   ${repoTile(repos, p, xRepos, y2, wSide, r2, year)}
   ${languageTile(repos, p, xLangs, y2, wSide, r2, year)}
+  ${showAi ? tile(PAD, y3, gridW, r3, T[4], aiTile(ai, gridW, r3, INK, label, big), 0.36) : ''}
 </svg>
 `
 }
