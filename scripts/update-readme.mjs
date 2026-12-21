@@ -13,12 +13,16 @@ const PERIODS = { daily: 1, weekly: 7, monthly: 30, yearly: 365 };
 // Only repos pushed within this many days are checked for myzig / napi-zig.
 const RECENT_DAYS = 400;
 
-// Apps on myzig outside this account, always listed under myzig as they are.
+// Repos always listed under myzig / napi-zig, whether or not the scan finds
+// them (outside this account, or built in a way it doesn't detect).
 const EXTRA_MYZIG = [
   {
     full_name: 'BM-Hospital/bm-relay',
     description: 'Desktop app for coding agents (Claude Code, Codex, Gemini CLI...) over ACP.',
   },
+];
+const EXTRA_NAPI_ZIG = [
+  { full_name: `${USER}/bm-pdf-view`, description: 'PDF viewer for React, rendered by PDFium in WebAssembly.' },
 ];
 
 // Short descriptions shown in the tables, by repo or npm package name. A repo
@@ -27,6 +31,7 @@ const EXTRA_MYZIG = [
 const DESCRIPTIONS = {
   myzig: 'Desktop apps in Zig, with native UI drawn on the GPU or a web frontend.',
   'my-monitor': 'Activity monitor for Windows, with a panel in the taskbar.',
+  mycode: 'Small, fast code editor with a native GPU-drawn UI.',
   'notes-markdown': 'Local-first Markdown notes app, Obsidian-style.',
   'windows-screenshot': 'Screenshot and annotation tool for Windows.',
   myconnection: 'SSH terminal and SFTP / SCP / FTP client for your VPS.',
@@ -125,9 +130,15 @@ async function classifyRepos() {
         b.repo.stargazers_count - a.repo.stargazers_count ||
         a.repo.name.localeCompare(b.repo.name),
     );
-  for (const { full_name, description } of EXTRA_MYZIG) {
-    const name = full_name.split('/')[1];
-    myzig.push({ repo: { name, full_name, description, html_url: `https://github.com/${full_name}`, stargazers_count: 0 } });
+  for (const [list, extras] of [
+    [myzig, EXTRA_MYZIG],
+    [napiZig, EXTRA_NAPI_ZIG],
+  ]) {
+    for (const { full_name, description } of extras) {
+      if (list.some(({ repo }) => repo.full_name === full_name)) continue;
+      const name = full_name.split('/')[1];
+      list.push({ repo: { name, full_name, description, html_url: `https://github.com/${full_name}`, stargazers_count: 0 } });
+    }
   }
   return { myzig: order(myzig, 'myzig'), napiZig: order(napiZig, 'napi-zig') };
 }
