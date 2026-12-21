@@ -10,9 +10,15 @@ const PAD = 40
 const GAP = 16
 
 // Tile colors stay the same in both themes; only the page around them changes.
-const TILE = { lime: '#d7ff3c', pink: '#ff5cb6', lilac: '#c6b5ff', orange: '#ff7b2e', blue: '#3c3cff' }
+// Tile colors in order: commits, streak, active days, best day, a fifth for charts.
+export const PALETTES = {
+  citrus: ['#d7ff3c', '#5eead4', '#a5b4fc', '#ffb340', '#60a5fa'],
+  ocean: ['#7dd3fc', '#2dd4bf', '#c4b5fd', '#fcd34d', '#818cf8'],
+  forest: ['#a3e635', '#34d399', '#fde68a', '#fb923c', '#22d3ee'],
+}
+let T = PALETTES.citrus
 const INK = '#0e0e11'
-const PALETTE = [TILE.lime, TILE.pink, TILE.lilac, TILE.orange, TILE.blue, '#8a8a93']
+let PALETTE = [...T, '#8a8a93']
 const PAGE = {
   dark: { bg: '#0e0e11', text: '#f5f5f2', muted: '#8f8f99', tile: '#1b1b20', faint: '#3a3a43' },
   light: { bg: '#f4f4ef', text: '#0e0e11', muted: '#6b6b73', tile: '#ffffff', faint: '#dcdcd4' },
@@ -67,7 +73,7 @@ function yearTile(years, p, x, y, w, h) {
       const bx = left + i * slot + (slot - barW) / 2
       const cx = (bx + barW / 2).toFixed(1)
       const now = i === years.length - 1
-      const fill = now ? TILE.pink : d.year === best ? TILE.lime : d.commits / max > 0.25 ? TILE.lilac : p.faint
+      const fill = now ? T[1] : d.year === best ? T[0] : d.commits / max > 0.25 ? T[2] : p.faint
       return `<rect class="gy" style="animation-delay:${(0.2 + i * 0.05).toFixed(2)}s" x="${bx.toFixed(1)}" y="${(top + chartH - bh).toFixed(1)}" width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="4" fill="${fill}"><title>${d.year}: ${fmt(d.commits)} commits</title></rect>
     <text x="${cx}" y="${(top + chartH - bh - 7).toFixed(1)}" class="mono small" fill="${p.muted}" text-anchor="middle">${compact(d.commits)}</text>
     <text x="${cx}" y="${h - 16}" class="mono small" fill="${now ? p.text : p.muted}" text-anchor="middle">'${String(d.year).slice(2)}</text>`
@@ -125,7 +131,9 @@ function languageTile(repos, p, x, y, w, h, year) {
     ${legend}`, 0.32)
 }
 
-export function renderCard({ createdAt, name, avatar, years, review }, h, theme, { user, updated }) {
+export function renderCard({ createdAt, name, avatar, years, review }, h, theme, { user, updated, palette = 'citrus' }) {
+  T = PALETTES[palette]
+  PALETTE = [...T, '#8a8a93']
   const p = PAGE[theme]
   const year = years.at(-1).year
   const since = new Date(createdAt).getUTCFullYear()
@@ -152,7 +160,7 @@ export function renderCard({ createdAt, name, avatar, years, review }, h, theme,
   <title id="title">GitHub stats for @${user}</title>
   <desc id="desc">${fmt(total)} commits since ${since}, ${fmt(years.at(-1).commits)} in ${year}. Streak ${h.current.length} days. Busiest day ${WEEKDAYS[busiest]}. ${fmt(h.active)} active days.</desc>
   <defs>
-    <clipPath id="avatar"><rect x="${PAD}" y="${PAD}" width="72" height="72" rx="22"/></clipPath>
+    <clipPath id="avatar"><circle cx="${PAD + 36}" cy="${PAD + 36}" r="36"/></clipPath>
   </defs>
   <style>
     text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -177,23 +185,23 @@ export function renderCard({ createdAt, name, avatar, years, review }, h, theme,
   <rect width="${W}" height="${H}" rx="28" fill="${p.bg}"/>
 
   <g class="pop">
-    <rect x="${PAD}" y="${PAD}" width="72" height="72" rx="22" fill="${p.tile}"/>
+    <circle cx="${PAD + 36}" cy="${PAD + 36}" r="37" fill="${p.faint}"/>
     ${avatar ? `<image href="${avatar}" x="${PAD}" y="${PAD}" width="72" height="72" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar)"/>` : ''}
     <text x="${PAD + 92}" y="${PAD + 36}" class="name" fill="${p.text}">${esc(name || user)}</text>
     <text x="${PAD + 92}" y="${PAD + 62}" class="mono handle" fill="${p.muted}">@${user} · since ${since} · ${years.length} years on GitHub</text>
     <text x="${W - PAD}" y="${PAD + 62}" class="mono handle" fill="${p.muted}" text-anchor="end">updated ${updated}</text>
   </g>
 
-  ${tile(x1[0], y1, w1[0], r1, TILE.lime, `${label('TOTAL COMMITS', INK)}
+  ${tile(x1[0], y1, w1[0], r1, T[0], `${label('TOTAL COMMITS', INK)}
     ${big(fmt(total), w1[0] - 48, 108, 132, INK)}
     <text x="26" y="${r1 - 24}" class="mid" fill="${INK}">${fmt(years.at(-1).commits)} in ${year} · best ${best.year}</text>`, 0.04)}
-  ${tile(x1[1], y1, w1[1], r1, TILE.pink, `${label('STREAK', INK)}
+  ${tile(x1[1], y1, w1[1], r1, T[1], `${label('STREAK', INK)}
     ${big(fmt(h.current.length), w1[1] - 48, 96, 132, INK)}
     <text x="26" y="${r1 - 24}" class="mid" fill="${INK}">days in a row${h.longest.length > h.current.length ? ` · best ${fmt(h.longest.length)}` : ''}</text>`, 0.08)}
-  ${tile(x1[2], y1, w1[2], r1, TILE.lilac, `${label('ACTIVE DAYS', INK)}
+  ${tile(x1[2], y1, w1[2], r1, T[2], `${label('ACTIVE DAYS', INK)}
     ${big(fmt(h.active), w1[2] - 48, 80, 128, INK)}
     <text x="26" y="${r1 - 24}" class="mid" fill="${INK}">${fmt(h.activeThisYear)} in ${year}</text>`, 0.12)}
-  ${tile(x1[3], y1, w1[3], r1, TILE.orange, `${label('BEST DAY', INK)}
+  ${tile(x1[3], y1, w1[3], r1, T[3], `${label('BEST DAY', INK)}
     ${big(WEEKDAYS[busiest], w1[3] - 48, 64, 120, INK)}
     ${weekBars(h.weekdays, 26, r1 - 52, w1[3] - 52, 28)}`, 0.16)}
 
