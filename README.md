@@ -81,4 +81,9 @@
     <source media="(prefers-color-scheme: dark)" srcset="./assets/habits-dark.svg">
     <img alt="Coding habits" src="./assets/habits-light.svg">
   </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/review-dark.svg">
+    <img alt="Year in review" src="./assets/review-light.svg">
+  </picture>
 </p>
