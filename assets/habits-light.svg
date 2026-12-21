@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" role="img" aria-labelledby="htitle hdesc">
+  <title id="htitle">Coding habits</title>
+  <desc id="hdesc">Current streak 1443 days, longest streak 1443 days, 1622 active days, busiest day Wed.</desc>
+  <defs>
+    <linearGradient id="day" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#9be9a8"/>
+      <stop offset="1" stop-color="#40c463"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .title { font-size: 20px; font-weight: 600; }
+    .head, .label, .sub, .unit, .day { fill: #59636e; }
+    .head { font-size: 13px; }
+    .label { font-size: 13px; font-weight: 600; }
+    .stat { font-size: 30px; font-weight: 700; fill: #1f2328; }
+    .unit { font-size: 14px; }
+    .sub { font-size: 12px; }
+    .day { font-size: 12px; }
+    .day.best { fill: #1f2328; font-weight: 700; }
+    .bar { transform-box: fill-box; transform-origin: bottom; animation: grow 0.8s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes grow { from { transform: scaleY(0); opacity: 0; } to { transform: scaleY(1); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="229" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="24" y="42" class="title">🔥 Coding habits</text>
+  <text x="24" y="64" class="head">@hunghg255 · days with contributions</text>
+  <g transform="translate(24 104)">
+      <text class="label">⚡ Current streak</text>
+      <text y="38"><tspan class="stat">1,443</tspan><tspan class="unit" dx="6">days</tspan></text>
+      <text y="62" class="sub">Jan 9, 2023 – Dec 21, 2026</text>
+    </g>
+  <g transform="translate(200 104)">
+      <text class="label">🏆 Longest streak</text>
+      <text y="38"><tspan class="stat">1,443</tspan><tspan class="unit" dx="6">days</tspan></text>
+      <text y="62" class="sub">Jan 9, 2023 – Dec 21, 2026</text>
+    </g>
+  <g transform="translate(376 104)">
+      <text class="label">📅 Active days</text>
+      <text y="38"><tspan class="stat">1,622</tspan><tspan class="unit" dx="6">days</tspan></text>
+      <text y="62" class="sub">355 in 2026</text>
+    </g>
+  <line x1="532" x2="532" y1="96" y2="202" stroke="#eaeef2"/>
+  <text x="556" y="72" class="label">Busiest day · <tspan fill="#216e39">Wed</tspan></text>
+  <g>
+    <g class="bar" style="animation-delay:0.00s">
+      <title>Mon: 2,744 contributions</title>
+      <rect x="564.2" y="101.5" width="20.8" height="82.5" rx="3" fill="url(#day)"/>
+    </g>
+    <text x="574.6" y="204" class="day" text-anchor="middle">Mon</text>
+    <g class="bar" style="animation-delay:0.06s">
+      <title>Tue: 2,732 contributions</title>
+      <rect x="601.3" y="101.9" width="20.8" height="82.1" rx="3" fill="url(#day)"/>
+    </g>
+    <text x="611.7" y="204" class="day" text-anchor="middle">Tue</text>
+    <g class="bar" style="animation-delay:0.12s">
+      <title>Wed: 3,060 contributions</title>
+      <rect x="638.5" y="92.0" width="20.8" height="92.0" rx="3" fill="#216e39"/>
+    </g>
+    <text x="648.9" y="204" class="day best" text-anchor="middle">Wed</text>
+    <g class="bar" style="animation-delay:0.18s">
+      <title>Thu: 3,028 contributions</title>
+      <rect x="675.6" y="93.0" width="20.8" height="91.0" rx="3" fill="url(#day)"/>
+    </g>
+    <text x="686.0" y="204" class="day" text-anchor="middle">Thu</text>
+    <g class="bar" style="animation-delay:0.24s">
+      <title>Fri: 2,581 contributions</title>
+      <rect x="712.7" y="106.4" width="20.8" height="77.6" rx="3" fill="url(#day)"/>
+    </g>
+    <text x="723.1" y="204" class="day" text-anchor="middle">Fri</text>
+    <g class="bar" style="animation-delay:0.30s">
+      <title>Sat: 1,447 contributions</title>
+      <rect x="749.9" y="140.5" width="20.8" height="43.5" rx="3" fill="url(#day)"/>
+    </g>
+    <text x="760.3" y="204" class="day" text-anchor="middle">Sat</text>
+    <g class="bar" style="animation-delay:0.36s">
+      <title>Sun: 1,213 contributions</title>
+      <rect x="787.0" y="147.5" width="20.8" height="36.5" rx="3" fill="url(#day)"/>
+    </g>
+    <text x="797.4" y="204" class="day" text-anchor="middle">Sun</text>
+  </g>
+</svg>

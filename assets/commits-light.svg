@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="title desc">
   <title id="title">Commits per year</title>
-  <desc id="desc">2018: 18, 2019: 22, 2020: 78, 2021: 80, 2022: 68, 2023: 2882, 2024: 2353, 2025: 1448, 2026: 4225</desc>
+  <desc id="desc">2018: 18, 2019: 22, 2020: 78, 2021: 80, 2022: 68, 2023: 2882, 2024: 2353, 2025: 1448, 2026: 4229</desc>
   <defs>
     <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
       <stop offset="0" stop-color="#9be9a8"/>
@@ -31,15 +31,15 @@
   <text x="24" y="42" class="title">📈 Commits per year</text>
   <text x="24" y="64" class="sub">@hunghg255 · since 2018 · updated 2026-12-21</text>
   <g transform="translate(546 38)">
-      <text class="stat" text-anchor="end">11,174</text>
+      <text class="stat" text-anchor="end">11,178</text>
       <text y="20" class="label" text-anchor="end">total commits</text>
     </g>
   <g transform="translate(681 38)">
-      <text class="stat" text-anchor="end">4,225</text>
+      <text class="stat" text-anchor="end">4,229</text>
       <text y="20" class="label" text-anchor="end">best year · 2026</text>
     </g>
   <g transform="translate(816 38)">
-      <text class="stat" text-anchor="end">4,225</text>
+      <text class="stat" text-anchor="end">4,229</text>
       <text y="20" class="label" text-anchor="end">2026 so far</text>
     </g>
   <g>
@@ -104,9 +104,9 @@
     </g>
     <text x="689.3" y="282" class="year" text-anchor="middle">2025</text>
     <g class="bar" style="animation-delay:0.48s">
-      <title>2026: 4,225 commits (so far)</title>
-      <rect x="749.8" y="160.0" width="48.0" height="100.0" rx="4" fill="url(#current)" stroke="#216e39" stroke-width="1.5" stroke-dasharray="4 3"/>
-      <text x="773.8" y="152.0" class="value best" text-anchor="middle">4.2k</text>
+      <title>2026: 4,229 commits (so far)</title>
+      <rect x="749.8" y="159.9" width="48.0" height="100.1" rx="4" fill="url(#current)" stroke="#216e39" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text x="773.8" y="151.9" class="value best" text-anchor="middle">4.2k</text>
     </g>
     <text x="773.8" y="282" class="year now" text-anchor="middle">2026</text>
   </g>
