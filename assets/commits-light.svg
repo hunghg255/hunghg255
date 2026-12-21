@@ -46,13 +46,13 @@
     <line x1="56" x2="816" y1="260" y2="260" stroke="#eaeef2" stroke-width="1"/>
     <text x="46" y="264" class="axis" text-anchor="end">0</text>
     <line x1="56" x2="816" y1="224.5" y2="224.5" stroke="#eaeef2" stroke-width="1"/>
-    <text x="46" y="228.5" class="axis" text-anchor="end">2k</text>
+    <text x="46" y="228.5" class="axis" text-anchor="end">1.5k</text>
     <line x1="56" x2="816" y1="189" y2="189" stroke="#eaeef2" stroke-width="1"/>
-    <text x="46" y="193" class="axis" text-anchor="end">4k</text>
+    <text x="46" y="193" class="axis" text-anchor="end">3k</text>
     <line x1="56" x2="816" y1="153.5" y2="153.5" stroke="#eaeef2" stroke-width="1"/>
-    <text x="46" y="157.5" class="axis" text-anchor="end">6k</text>
+    <text x="46" y="157.5" class="axis" text-anchor="end">4.5k</text>
     <line x1="56" x2="816" y1="118" y2="118" stroke="#eaeef2" stroke-width="1"/>
-    <text x="46" y="122" class="axis" text-anchor="end">8k</text>
+    <text x="46" y="122" class="axis" text-anchor="end">6k</text>
   </g>
   <g>
     <g class="bar" style="animation-delay:0.00s">
@@ -87,26 +87,26 @@
     <text x="436.0" y="282" class="year" text-anchor="middle">2022</text>
     <g class="bar" style="animation-delay:0.30s">
       <title>2023: 2,882 commits</title>
-      <rect x="496.4" y="208.8" width="48.0" height="51.2" rx="4" fill="url(#bar)"/>
-      <text x="520.4" y="200.8" class="value" text-anchor="middle">2.9k</text>
+      <rect x="496.4" y="191.8" width="48.0" height="68.2" rx="4" fill="url(#bar)"/>
+      <text x="520.4" y="183.8" class="value" text-anchor="middle">2.9k</text>
     </g>
     <text x="520.4" y="282" class="year" text-anchor="middle">2023</text>
     <g class="bar" style="animation-delay:0.36s">
       <title>2024: 2,353 commits</title>
-      <rect x="580.9" y="218.2" width="48.0" height="41.8" rx="4" fill="url(#bar)"/>
-      <text x="604.9" y="210.2" class="value" text-anchor="middle">2.4k</text>
+      <rect x="580.9" y="204.3" width="48.0" height="55.7" rx="4" fill="url(#bar)"/>
+      <text x="604.9" y="196.3" class="value" text-anchor="middle">2.4k</text>
     </g>
     <text x="604.9" y="282" class="year" text-anchor="middle">2024</text>
     <g class="bar" style="animation-delay:0.42s">
       <title>2025: 1,448 commits</title>
-      <rect x="665.3" y="234.3" width="48.0" height="25.7" rx="4" fill="url(#bar)"/>
-      <text x="689.3" y="226.3" class="value" text-anchor="middle">1.4k</text>
+      <rect x="665.3" y="225.7" width="48.0" height="34.3" rx="4" fill="url(#bar)"/>
+      <text x="689.3" y="217.7" class="value" text-anchor="middle">1.4k</text>
     </g>
     <text x="689.3" y="282" class="year" text-anchor="middle">2025</text>
     <g class="bar" style="animation-delay:0.48s">
       <title>2026: 4,225 commits (so far)</title>
-      <rect x="749.8" y="185.0" width="48.0" height="75.0" rx="4" fill="url(#current)" stroke="#216e39" stroke-width="1.5" stroke-dasharray="4 3"/>
-      <text x="773.8" y="177.0" class="value best" text-anchor="middle">4.2k</text>
+      <rect x="749.8" y="160.0" width="48.0" height="100.0" rx="4" fill="url(#current)" stroke="#216e39" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text x="773.8" y="152.0" class="value best" text-anchor="middle">4.2k</text>
     </g>
     <text x="773.8" y="282" class="year now" text-anchor="middle">2026</text>
   </g>

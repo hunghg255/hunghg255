@@ -66,11 +66,11 @@ const fmt = (n) => n.toLocaleString('en-US')
 const compact = (n) =>
   n >= 10000 ? `${Math.round(n / 1000)}k` : n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, '')}k` : String(n)
 
-// Four grid steps of a round size (1, 2 or 5 × 10^n) that cover `value`.
+// Four grid steps of a round size (1, 1.5, 2, 3 or 5 × 10^n) that cover `value`.
 function niceMax(value) {
   const raw = Math.max(value, 4) / 4
   const pow = 10 ** Math.floor(Math.log10(raw))
-  const step = [1, 2, 5, 10].map((m) => m * pow).find((s) => s >= raw)
+  const step = [1, 1.5, 2, 3, 5, 10].map((m) => m * pow).find((s) => s >= raw)
   return step * 4
 }
 
