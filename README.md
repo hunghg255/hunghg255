@@ -18,6 +18,13 @@
 </p>
 </div>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/commits-dark.svg">
+    <img alt="Commits per year" src="./assets/commits-light.svg">
+  </picture>
+</p>
+
 <h2 align='center'>🚀 Projects</h2>
 
 <!-- projects:start -->
