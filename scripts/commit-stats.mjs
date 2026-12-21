@@ -36,8 +36,21 @@ async function graphql(query) {
   }
 }
 
+// The avatar is embedded: GitHub doesn't load images an SVG links to.
+async function dataUri(url) {
+  try {
+    const res = await fetch(url)
+    if (res.ok) {
+      const type = res.headers.get('content-type') ?? 'image/png'
+      return `data:${type};base64,${Buffer.from(await res.arrayBuffer()).toString('base64')}`
+    }
+  } catch {}
+  const local = await readFile(new URL('../img/me.jpeg', import.meta.url))
+  return `data:image/jpeg;base64,${local.toString('base64')}`
+}
+
 async function fetchCounts() {
-  const { user } = await graphql(`{ user(login: "${USER}") { createdAt } }`)
+  const { user } = await graphql(`{ user(login: "${USER}") { createdAt name avatarUrl(size: 160) } }`)
   const now = new Date()
   const first = new Date(user.createdAt).getUTCFullYear()
   const last = now.getUTCFullYear()
@@ -50,6 +63,8 @@ async function fetchCounts() {
   const review = await graphql(REVIEW_QUERY(USER, last, now.toISOString()))
   return {
     createdAt: user.createdAt,
+    name: user.name,
+    avatar: await dataUri(user.avatarUrl),
     review: reviewData(review, USER),
     years: Object.entries(data.user).map(([key, value]) => ({
       year: Number(key.slice(1)),

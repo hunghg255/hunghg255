@@ -1,11 +1,11 @@
-// One "bento" SVG card: colored tiles with the headline numbers, commits per
-// year, this year's top repositories and its languages.
+// One "bento" SVG card: avatar and name, colored tiles with the headline
+// numbers, commits per year, this year's top repositories and its languages.
 
 import { WEEKDAYS } from './habits.mjs'
 import { languages } from './review.mjs'
 
 const W = 1200
-const H = 690
+const H = 632
 const PAD = 40
 const GAP = 16
 
@@ -82,7 +82,7 @@ function repoTile(repos, p, x, y, w, h, year) {
   const max = Math.max(...top.map((r) => r.commits), 1)
   const rows = top
     .map((r, i) => {
-      const ry = 66 + i * 26
+      const ry = 72 + i * 32
       const name = r.name ? esc(r.name.length > 17 ? `${r.name.slice(0, 16)}…` : r.name) : '🔒 private'
       const bw = Math.max(4, (r.commits / max) * (w - 26 - 156 - 40))
       return `<text x="26" y="${ry + 11}" class="repo" fill="${r.name ? p.text : p.muted}">${name}</text>
@@ -103,7 +103,7 @@ function languageTile(repos, p, x, y, w, h, year) {
   const segments = langs
     .map((l, i) => {
       const sw = (l.commits / total) * barW
-      const seg = `<rect x="${bx.toFixed(1)}" y="64" width="${Math.max(sw, 0.5).toFixed(1)}" height="22" fill="${PALETTE[i]}"><title>${esc(l.name)}: ${fmt(l.commits)} commits</title></rect>`
+      const seg = `<rect x="${bx.toFixed(1)}" y="70" width="${Math.max(sw, 0.5).toFixed(1)}" height="22" fill="${PALETTE[i]}"><title>${esc(l.name)}: ${fmt(l.commits)} commits</title></rect>`
       bx += sw
       return seg
     })
@@ -111,22 +111,21 @@ function languageTile(repos, p, x, y, w, h, year) {
   const legend = langs
     .map((l, i) => {
       const lx = 26 + (i % 2) * (barW / 2)
-      const ly = 120 + Math.floor(i / 2) * 26
+      const ly = 132 + Math.floor(i / 2) * 32
       const pct = (l.commits / total) * 100
       return `<rect x="${lx}" y="${ly - 10}" width="11" height="11" rx="3" fill="${PALETTE[i]}"/>
     <text x="${lx + 19}" y="${ly}" class="mono legend" fill="${p.text}">${esc(l.name)} <tspan fill="${p.muted}">${pct < 1 ? '&lt;1' : Math.round(pct)}%</tspan></text>`
     })
     .join('\n    ')
   return tile(x, y, w, h, p.tile, `${label(`LANGUAGES · ${year}`, p.muted)}
-    <text x="${w - 26}" y="41" class="headline" fill="${p.text}" text-anchor="end">${esc(langs[0].name)}</text>
-    <clipPath id="stack"><rect x="26" y="64" width="${barW}" height="22" rx="11"/></clipPath>
+    <clipPath id="stack"><rect x="26" y="70" width="${barW}" height="22" rx="11"/></clipPath>
     <g clip-path="url(#stack)">
       ${segments}
     </g>
     ${legend}`, 0.32)
 }
 
-export function renderCard({ createdAt, years, review }, h, theme, { user, updated }) {
+export function renderCard({ createdAt, name, avatar, years, review }, h, theme, { user, updated }) {
   const p = PAGE[theme]
   const year = years.at(-1).year
   const since = new Date(createdAt).getUTCFullYear()
@@ -135,32 +134,36 @@ export function renderCard({ createdAt, years, review }, h, theme, { user, updat
   const busiest = h.weekdays.indexOf(Math.max(...h.weekdays))
   const repos = [...(review ?? [])].sort((a, b) => b.commits - a.commits)
 
-  const right = 452 // x where the tile grid starts
-  const gridW = W - PAD - right
-  const r1 = 214
-  const r2 = 150
-  const r3 = H - PAD * 2 - r1 - r2 - GAP * 2
-  const y2 = PAD + r1 + GAP
-  const y3 = y2 + r2 + GAP
-  const wCommits = 412
-  const wStreak = gridW - wCommits - GAP
-  const w3 = (gridW - GAP * 2) / 3
-  const wHalf = (gridW - GAP) / 2
+  const gridW = W - PAD * 2
+  const y1 = 136
+  const r1 = 190
+  const y2 = y1 + r1 + GAP
+  const r2 = H - PAD - y2
+  // Row 1: commits, streak, active days, best day. Row 2: years, repos, languages.
+  const w1 = [372, 268, 232]
+  w1.push(gridW - w1.reduce((a, b) => a + b, 0) - GAP * 3)
+  const x1 = w1.map((_, i) => PAD + w1.slice(0, i).reduce((a, b) => a + b, 0) + GAP * i)
+  const wSide = 318
+  const wYears = gridW - wSide * 2 - GAP * 2
+  const xRepos = PAD + wYears + GAP
+  const xLangs = xRepos + wSide + GAP
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
   <title id="title">GitHub stats for @${user}</title>
   <desc id="desc">${fmt(total)} commits since ${since}, ${fmt(years.at(-1).commits)} in ${year}. Streak ${h.current.length} days. Busiest day ${WEEKDAYS[busiest]}. ${fmt(h.active)} active days.</desc>
+  <defs>
+    <clipPath id="avatar"><rect x="${PAD}" y="${PAD}" width="72" height="72" rx="22"/></clipPath>
+  </defs>
   <style>
     text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    .big, .title, .headline { font-weight: 900; letter-spacing: -0.045em; }
-    .title { font-size: 92px; }
-    .headline { font-size: 22px; letter-spacing: -0.02em; }
+    .big, .name { font-weight: 900; letter-spacing: -0.045em; }
+    .name { font-size: 34px; letter-spacing: -0.03em; }
     .mid { font-size: 17px; font-weight: 700; }
     .label, .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; }
     .label { font-size: 14px; font-weight: 600; letter-spacing: 0.12em; }
     .small { font-size: 11px; }
     .legend { font-size: 13px; }
-    .handle { font-size: 22px; font-weight: 600; }
+    .handle { font-size: 15px; }
     .repo { font-size: 14px; font-weight: 600; }
     .gy, .gx { transform-box: fill-box; animation: 0.8s cubic-bezier(.2,.8,.2,1) both; }
     .gy { transform-origin: bottom; animation-name: gy; }
@@ -174,34 +177,29 @@ export function renderCard({ createdAt, years, review }, h, theme, { user, updat
   <rect width="${W}" height="${H}" rx="28" fill="${p.bg}"/>
 
   <g class="pop">
-    <rect x="${PAD}" y="${PAD}" width="132" height="40" rx="20" fill="${TILE.lime}"/>
-    <text x="${PAD + 66}" y="${PAD + 26}" class="label" fill="${INK}" text-anchor="middle">${years.length} YEARS</text>
-    <text x="${PAD - 4}" y="${PAD + 150}" class="title" fill="${p.text}">GitHub</text>
-    <text x="${PAD - 4}" y="${PAD + 240}" class="title" fill="${p.text}">stats<tspan fill="${TILE.pink}">.</tspan></text>
-    <text x="${PAD}" y="${PAD + 290}" class="mono handle" fill="${p.text}">@${user}</text>
-    <text x="${PAD}" y="${PAD + 318}" class="mono legend" fill="${p.muted}">since ${since} · updated ${updated}</text>
+    <rect x="${PAD}" y="${PAD}" width="72" height="72" rx="22" fill="${p.tile}"/>
+    ${avatar ? `<image href="${avatar}" x="${PAD}" y="${PAD}" width="72" height="72" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar)"/>` : ''}
+    <text x="${PAD + 92}" y="${PAD + 36}" class="name" fill="${p.text}">${esc(name || user)}</text>
+    <text x="${PAD + 92}" y="${PAD + 62}" class="mono handle" fill="${p.muted}">@${user} · since ${since} · ${years.length} years on GitHub</text>
+    <text x="${W - PAD}" y="${PAD + 62}" class="mono handle" fill="${p.muted}" text-anchor="end">updated ${updated}</text>
   </g>
 
-  ${tile(right, PAD, wCommits, r1, TILE.lime, `${label('TOTAL COMMITS', INK)}
-    ${big(fmt(total), wCommits - 48, 112, 140, INK)}
-    <text x="26" y="${r1 - 26}" class="mid" fill="${INK}">${fmt(years.at(-1).commits)} in ${year}</text>`, 0.04)}
-  ${tile(right + wCommits + GAP, PAD, wStreak, r1, TILE.pink, `${label('STREAK', INK)}
-    ${big(fmt(h.current.length), wStreak - 48, 100, 140, INK)}
-    <text x="26" y="${r1 - 26}" class="mid" fill="${INK}">days in a row${h.longest.length > h.current.length ? ` · best ${fmt(h.longest.length)}` : ''}</text>`, 0.08)}
+  ${tile(x1[0], y1, w1[0], r1, TILE.lime, `${label('TOTAL COMMITS', INK)}
+    ${big(fmt(total), w1[0] - 48, 108, 132, INK)}
+    <text x="26" y="${r1 - 24}" class="mid" fill="${INK}">${fmt(years.at(-1).commits)} in ${year} · best ${best.year}</text>`, 0.04)}
+  ${tile(x1[1], y1, w1[1], r1, TILE.pink, `${label('STREAK', INK)}
+    ${big(fmt(h.current.length), w1[1] - 48, 96, 132, INK)}
+    <text x="26" y="${r1 - 24}" class="mid" fill="${INK}">days in a row${h.longest.length > h.current.length ? ` · best ${fmt(h.longest.length)}` : ''}</text>`, 0.08)}
+  ${tile(x1[2], y1, w1[2], r1, TILE.lilac, `${label('ACTIVE DAYS', INK)}
+    ${big(fmt(h.active), w1[2] - 48, 80, 128, INK)}
+    <text x="26" y="${r1 - 24}" class="mid" fill="${INK}">${fmt(h.activeThisYear)} in ${year}</text>`, 0.12)}
+  ${tile(x1[3], y1, w1[3], r1, TILE.orange, `${label('BEST DAY', INK)}
+    ${big(WEEKDAYS[busiest], w1[3] - 48, 64, 120, INK)}
+    ${weekBars(h.weekdays, 26, r1 - 52, w1[3] - 52, 28)}`, 0.16)}
 
-  ${tile(right, y2, w3, r2, TILE.lilac, `${label('ACTIVE DAYS', INK)}
-    ${big(fmt(h.active), w3 - 48, 60, 100, INK)}
-    <text x="26" y="${r2 - 22}" class="mid" fill="${INK}">${fmt(h.activeThisYear)} in ${year}</text>`, 0.12)}
-  ${tile(right + w3 + GAP, y2, w3, r2, TILE.orange, `${label('BEST DAY', INK)}
-    ${big(WEEKDAYS[busiest], 110, 60, 100, INK)}
-    ${weekBars(h.weekdays, 26, r2 - 40, w3 - 52, 22)}`, 0.16)}
-  ${tile(right + (w3 + GAP) * 2, y2, w3, r2, TILE.blue, `${label('BEST YEAR', '#ffffff')}
-    ${big(String(best.year), w3 - 48, 60, 100, '#ffffff')}
-    <text x="26" y="${r2 - 22}" class="mid" fill="#ffffff">${fmt(best.commits)} commits</text>`, 0.2)}
-
-  ${yearTile(years, p, PAD, y3, right - PAD - GAP, r3)}
-  ${repoTile(repos, p, right, y3, wHalf, r3, year)}
-  ${languageTile(repos, p, right + wHalf + GAP, y3, wHalf, r3, year)}
+  ${yearTile(years, p, PAD, y2, wYears, r2)}
+  ${repoTile(repos, p, xRepos, y2, wSide, r2, year)}
+  ${languageTile(repos, p, xLangs, y2, wSide, r2, year)}
 </svg>
 `
 }
