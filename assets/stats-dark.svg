@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="744" viewBox="0 0 1200 744" role="img" aria-labelledby="title desc">
   <title id="title">GitHub stats for @hunghg255</title>
-  <desc id="desc">11,181 commits since 2018, 4,232 in 2026. Streak 1443 days. Busiest day Wed. 1,622 active days.</desc>
+  <desc id="desc">11,188 commits since 2018, 4,239 in 2026. Streak 1443 days. Busiest day Wed. 1,622 active days.</desc>
   <defs>
     <clipPath id="avatar"><circle cx="56" cy="56" r="36"/></clipPath>
   </defs>
@@ -38,8 +38,8 @@
     <g class="pop" style="animation-delay:0.04s">
     <rect width="388" height="190" rx="22" fill="#d7ff3c"/>
     <text x="26" y="40" class="label" fill="#0e0e11">TOTAL COMMITS</text>
-    <text x="24" y="132" class="big" font-size="88" fill="#0e0e11">11,181</text>
-    <text x="26" y="166" class="mid" fill="#0e0e11">4,232 in 2026 · best 2026</text>
+    <text x="24" y="132" class="big" font-size="88" fill="#0e0e11">11,188</text>
+    <text x="26" y="166" class="mid" fill="#0e0e11">4,239 in 2026 · best 2026</text>
     </g>
   </g>
   <g transform="translate(424 112)">
@@ -63,7 +63,7 @@
     <rect width="200" height="190" rx="22" fill="#ffb340"/>
     <text x="26" y="40" class="label" fill="#0e0e11">BEST DAY</text>
     <text x="24" y="120" class="big" font-size="64" fill="#0e0e11">Wed</text>
-    <rect class="gy" style="animation-delay:0.30s" x="29.8" y="140.9" width="13.5" height="25.1" rx="3" fill="#0e0e11" fill-opacity="0.28"><title>Mon: 2,748</title></rect>
+    <rect class="gy" style="animation-delay:0.30s" x="29.8" y="140.8" width="13.5" height="25.2" rx="3" fill="#0e0e11" fill-opacity="0.28"><title>Mon: 2,756</title></rect>
     <rect class="gy" style="animation-delay:0.35s" x="50.9" y="141.0" width="13.5" height="25.0" rx="3" fill="#0e0e11" fill-opacity="0.28"><title>Tue: 2,732</title></rect>
     <rect class="gy" style="animation-delay:0.40s" x="72.1" y="138.0" width="13.5" height="28.0" rx="3" fill="#0e0e11" fill-opacity="1"><title>Wed: 3,060</title></rect>
     <rect class="gy" style="animation-delay:0.45s" x="93.2" y="138.3" width="13.5" height="27.7" rx="3" fill="#0e0e11" fill-opacity="0.28"><title>Thu: 3,028</title></rect>
@@ -92,16 +92,16 @@
     <rect class="gy" style="animation-delay:0.40s" x="219.7" y="207.0" width="28.7" height="3.0" rx="4" fill="#3a3a43"><title>2022: 68 commits</title></rect>
     <text x="234.0" y="200.0" class="mono small" fill="#8f8f99" text-anchor="middle">68</text>
     <text x="234.0" y="234" class="mono small" fill="#8f8f99" text-anchor="middle">'22</text>
-    <rect class="gy" style="animation-delay:0.45s" x="265.9" y="117.4" width="28.7" height="92.6" rx="4" fill="#a5b4fc"><title>2023: 2,882 commits</title></rect>
-    <text x="280.2" y="110.4" class="mono small" fill="#8f8f99" text-anchor="middle">2.9k</text>
+    <rect class="gy" style="animation-delay:0.45s" x="265.9" y="117.5" width="28.7" height="92.5" rx="4" fill="#a5b4fc"><title>2023: 2,882 commits</title></rect>
+    <text x="280.2" y="110.5" class="mono small" fill="#8f8f99" text-anchor="middle">2.9k</text>
     <text x="280.2" y="234" class="mono small" fill="#8f8f99" text-anchor="middle">'23</text>
-    <rect class="gy" style="animation-delay:0.50s" x="312.1" y="134.4" width="28.7" height="75.6" rx="4" fill="#a5b4fc"><title>2024: 2,353 commits</title></rect>
-    <text x="326.4" y="127.4" class="mono small" fill="#8f8f99" text-anchor="middle">2.4k</text>
+    <rect class="gy" style="animation-delay:0.50s" x="312.1" y="134.5" width="28.7" height="75.5" rx="4" fill="#a5b4fc"><title>2024: 2,353 commits</title></rect>
+    <text x="326.4" y="127.5" class="mono small" fill="#8f8f99" text-anchor="middle">2.4k</text>
     <text x="326.4" y="234" class="mono small" fill="#8f8f99" text-anchor="middle">'24</text>
     <rect class="gy" style="animation-delay:0.55s" x="358.3" y="163.5" width="28.7" height="46.5" rx="4" fill="#a5b4fc"><title>2025: 1,448 commits</title></rect>
     <text x="372.7" y="156.5" class="mono small" fill="#8f8f99" text-anchor="middle">1.4k</text>
     <text x="372.7" y="234" class="mono small" fill="#8f8f99" text-anchor="middle">'25</text>
-    <rect class="gy" style="animation-delay:0.60s" x="404.6" y="74.0" width="28.7" height="136.0" rx="4" fill="#5eead4"><title>2026: 4,232 commits</title></rect>
+    <rect class="gy" style="animation-delay:0.60s" x="404.6" y="74.0" width="28.7" height="136.0" rx="4" fill="#5eead4"><title>2026: 4,239 commits</title></rect>
     <text x="418.9" y="67.0" class="mono small" fill="#8f8f99" text-anchor="middle">4.2k</text>
     <text x="418.9" y="234" class="mono small" fill="#f5f5f2" text-anchor="middle">'26</text>
     </g>
@@ -111,20 +111,20 @@
     <rect width="330" height="250" rx="22" fill="#1b1b20"/>
     <text x="26" y="40" class="label" fill="#8f8f99">TOP REPOS · 2026</text>
     <text x="26" y="83" class="repo" fill="#8f8f99">🔒 private</text>
-    <rect class="gx" style="animation-delay:0.30s" x="156" y="72" width="108.0" height="12" rx="6" fill="#d7ff3c"><title>Private repository: 851 commits</title></rect>
-    <text x="272.0" y="83" class="mono small" fill="#8f8f99">851</text>
+    <rect class="gx" style="animation-delay:0.30s" x="156" y="72" width="108.0" height="12" rx="6" fill="#d7ff3c"><title>Private repository: 853 commits</title></rect>
+    <text x="272.0" y="83" class="mono small" fill="#8f8f99">853</text>
     <text x="26" y="115" class="repo" fill="#f5f5f2">hunghg255</text>
-    <rect class="gx" style="animation-delay:0.36s" x="156" y="104" width="47.6" height="12" rx="6" fill="#5eead4"><title>hunghg255: 375 commits</title></rect>
-    <text x="211.6" y="115" class="mono small" fill="#8f8f99">375</text>
+    <rect class="gx" style="animation-delay:0.36s" x="156" y="104" width="47.6" height="12" rx="6" fill="#5eead4"><title>hunghg255: 376 commits</title></rect>
+    <text x="211.6" y="115" class="mono small" fill="#8f8f99">376</text>
     <text x="26" y="147" class="repo" fill="#f5f5f2">auto-green</text>
-    <rect class="gx" style="animation-delay:0.42s" x="156" y="136" width="44.8" height="12" rx="6" fill="#a5b4fc"><title>auto-green: 353 commits</title></rect>
-    <text x="208.8" y="147" class="mono small" fill="#8f8f99">353</text>
+    <rect class="gx" style="animation-delay:0.42s" x="156" y="136" width="44.7" height="12" rx="6" fill="#a5b4fc"><title>auto-green: 353 commits</title></rect>
+    <text x="208.7" y="147" class="mono small" fill="#8f8f99">353</text>
     <text x="26" y="179" class="repo" fill="#8f8f99">🔒 private</text>
-    <rect class="gx" style="animation-delay:0.48s" x="156" y="168" width="36.3" height="12" rx="6" fill="#ffb340"><title>Private repository: 286 commits</title></rect>
-    <text x="200.3" y="179" class="mono small" fill="#8f8f99">286</text>
+    <rect class="gx" style="animation-delay:0.48s" x="156" y="168" width="36.2" height="12" rx="6" fill="#ffb340"><title>Private repository: 286 commits</title></rect>
+    <text x="200.2" y="179" class="mono small" fill="#8f8f99">286</text>
     <text x="26" y="211" class="repo" fill="#8f8f99">🔒 private</text>
-    <rect class="gx" style="animation-delay:0.54s" x="156" y="200" width="25.0" height="12" rx="6" fill="#60a5fa"><title>Private repository: 197 commits</title></rect>
-    <text x="189.0" y="211" class="mono small" fill="#8f8f99">197</text>
+    <rect class="gx" style="animation-delay:0.54s" x="156" y="200" width="24.9" height="12" rx="6" fill="#60a5fa"><title>Private repository: 197 commits</title></rect>
+    <text x="188.9" y="211" class="mono small" fill="#8f8f99">197</text>
     </g>
   </g>
   <g transform="translate(850 318)">
@@ -133,10 +133,10 @@
     <text x="26" y="40" class="label" fill="#8f8f99">LANGUAGES · 2026</text>
     <clipPath id="stack"><rect x="26" y="70" width="278" height="22" rx="11"/></clipPath>
     <g clip-path="url(#stack)">
-      <rect x="26.0" y="70" width="136.8" height="22" fill="#d7ff3c"><title>TypeScript: 2,082 commits</title></rect>
-      <rect x="162.8" y="70" width="46.3" height="22" fill="#5eead4"><title>JavaScript: 705 commits</title></rect>
-      <rect x="209.1" y="70" width="34.0" height="22" fill="#a5b4fc"><title>Go: 517 commits</title></rect>
-      <rect x="243.0" y="70" width="28.1" height="22" fill="#ffb340"><title>Zig: 428 commits</title></rect>
+      <rect x="26.0" y="70" width="136.7" height="22" fill="#d7ff3c"><title>TypeScript: 2,084 commits</title></rect>
+      <rect x="162.7" y="70" width="46.3" height="22" fill="#5eead4"><title>JavaScript: 706 commits</title></rect>
+      <rect x="209.0" y="70" width="33.9" height="22" fill="#a5b4fc"><title>Go: 517 commits</title></rect>
+      <rect x="242.9" y="70" width="28.3" height="22" fill="#ffb340"><title>Zig: 432 commits</title></rect>
       <rect x="271.2" y="70" width="3.7" height="22" fill="#60a5fa"><title>EJS: 57 commits</title></rect>
       <rect x="274.9" y="70" width="29.1" height="22" fill="#8a8a93"><title>Other: 443 commits</title></rect>
     </g>
@@ -159,14 +159,14 @@
     <rect width="1160" height="140" rx="22" fill="#1b1b20"/>
     <text x="26" y="40" class="label" fill="#8f8f99">AI-ASSISTED · 2026</text>
     <text x="24" y="114" class="big" font-size="72" fill="#d7ff3c">9%</text>
-    <text x="206" y="90" class="mid" fill="#f5f5f2">387 of</text>
-    <text x="206" y="112" class="mid" fill="#f5f5f2">4,503 commits</text>
+    <text x="206" y="90" class="mid" fill="#f5f5f2">392 of</text>
+    <text x="206" y="112" class="mid" fill="#f5f5f2">4,511 commits</text>
     <clipPath id="ai-bar"><rect x="380" y="58" width="754" height="22" rx="11"/></clipPath>
     <g clip-path="url(#ai-bar)">
-      <rect x="380.0" y="58" width="754.0" height="22" fill="#d7ff3c" stroke="#1b1b20" stroke-width="2"><title>Claude: 387 commits</title></rect>
+      <rect x="380.0" y="58" width="754.0" height="22" fill="#d7ff3c" stroke="#1b1b20" stroke-width="2"><title>Claude: 392 commits</title></rect>
     </g>
     <rect x="380" y="100" width="11" height="11" rx="3" fill="#d7ff3c"/>
-    <text x="399" y="110" class="mono legend" fill="#f5f5f2">Claude <tspan font-weight="700">387</tspan></text>
+    <text x="399" y="110" class="mono legend" fill="#f5f5f2">Claude <tspan font-weight="700">392</tspan></text>
     </g>
   </g>
 </svg>
