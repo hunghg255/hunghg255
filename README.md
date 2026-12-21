@@ -73,17 +73,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/commits-dark.svg">
-    <img alt="Commits per year" src="./assets/commits-light.svg">
-  </picture>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/habits-dark.svg">
-    <img alt="Coding habits" src="./assets/habits-light.svg">
-  </picture>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/review-dark.svg">
-    <img alt="Year in review" src="./assets/review-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+    <img alt="GitHub stats" src="./assets/stats-light.svg">
   </picture>
 </p>

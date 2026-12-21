@@ -21,15 +21,22 @@ export function reviewData(data, user) {
   }))
 }
 
+// Repositories without a language and the languages past `limit` share one "Other".
 export function languages(repos, limit) {
   const by = new Map()
+  let other = 0
   for (const r of repos) {
+    if (r.language === 'Other') {
+      other += r.commits
+      continue
+    }
     const l = by.get(r.language) ?? { name: r.language, color: r.color, commits: 0 }
     l.commits += r.commits
     by.set(r.language, l)
   }
   const sorted = [...by.values()].sort((a, b) => b.commits - a.commits)
-  if (sorted.length <= limit) return sorted
-  const rest = sorted.slice(limit - 1).reduce((s, l) => s + l.commits, 0)
-  return [...sorted.slice(0, limit - 1), { name: 'Other', color: '#8b949e', commits: rest }]
+  const keep = sorted.length + (other > 0 ? 1 : 0) <= limit ? sorted.length : limit - 1
+  other += sorted.slice(keep).reduce((s, l) => s + l.commits, 0)
+  const out = sorted.slice(0, keep)
+  return other > 0 ? [...out, { name: 'Other', color: '#8b949e', commits: other }] : out
 }
