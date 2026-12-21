@@ -73,7 +73,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/commits-dark.svg">
-    <img alt="Commits per year" src="./assets/commits-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+    <img alt="GitHub stats" src="./assets/stats-light.svg">
   </picture>
 </p>
