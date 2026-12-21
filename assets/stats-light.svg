@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="632" viewBox="0 0 1200 632" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="744" viewBox="0 0 1200 744" role="img" aria-labelledby="title desc">
   <title id="title">GitHub stats for @hunghg255</title>
-  <desc id="desc">11,178 commits since 2018, 4,229 in 2026. Streak 1443 days. Busiest day Wed. 1,622 active days.</desc>
+  <desc id="desc">11,181 commits since 2018, 4,232 in 2026. Streak 1443 days. Busiest day Wed. 1,622 active days.</desc>
   <defs>
-    <clipPath id="avatar"><circle cx="76" cy="76" r="36"/></clipPath>
+    <clipPath id="avatar"><circle cx="56" cy="56" r="36"/></clipPath>
   </defs>
   <style>
     text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -24,46 +24,46 @@
     @keyframes pop { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { .gy, .gx, .pop { animation: none; } }
   </style>
-  <rect width="1200" height="632" rx="28" fill="#f4f4ef"/>
+  <rect width="1200" height="744" rx="24" fill="#f4f4ef"/>
 
   <g class="pop">
-    <circle cx="76" cy="76" r="37" fill="#dcdcd4"/>
-    <image href="data:image/jpeg;base64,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" x="40" y="40" width="72" height="72" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar)"/>
-    <text x="132" y="76" class="name" fill="#0e0e11">Hung Hoang</text>
-    <text x="132" y="102" class="mono handle" fill="#6b6b73">@hunghg255 · since 2018 · 9 years on GitHub</text>
-    <text x="1160" y="102" class="mono handle" fill="#6b6b73" text-anchor="end">updated 2026-12-21</text>
+    <circle cx="56" cy="56" r="37" fill="#dcdcd4"/>
+    <image href="data:image/jpeg;base64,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" x="20" y="20" width="72" height="72" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar)"/>
+    <text x="112" y="56" class="name" fill="#0e0e11">Hung Hoang</text>
+    <text x="112" y="82" class="mono handle" fill="#6b6b73">@hunghg255 · since 2018 · 9 years on GitHub</text>
+    <text x="1180" y="82" class="mono handle" fill="#6b6b73" text-anchor="end">updated 2026-12-21</text>
   </g>
 
-  <g transform="translate(40 136)">
+  <g transform="translate(20 112)">
     <g class="pop" style="animation-delay:0.04s">
-    <rect width="372" height="190" rx="22" fill="#d7ff3c"/>
+    <rect width="388" height="190" rx="22" fill="#d7ff3c"/>
     <text x="26" y="40" class="label" fill="#0e0e11">TOTAL COMMITS</text>
-    <text x="24" y="132" class="big" font-size="84" fill="#0e0e11">11,178</text>
-    <text x="26" y="166" class="mid" fill="#0e0e11">4,229 in 2026 · best 2026</text>
+    <text x="24" y="132" class="big" font-size="88" fill="#0e0e11">11,181</text>
+    <text x="26" y="166" class="mid" fill="#0e0e11">4,232 in 2026 · best 2026</text>
     </g>
   </g>
-  <g transform="translate(428 136)">
+  <g transform="translate(424 112)">
     <g class="pop" style="animation-delay:0.08s">
-    <rect width="268" height="190" rx="22" fill="#5eead4"/>
+    <rect width="280" height="190" rx="22" fill="#5eead4"/>
     <text x="26" y="40" class="label" fill="#0e0e11">STREAK</text>
-    <text x="24" y="132" class="big" font-size="68" fill="#0e0e11">1,443</text>
+    <text x="24" y="132" class="big" font-size="72" fill="#0e0e11">1,443</text>
     <text x="26" y="166" class="mid" fill="#0e0e11">days in a row</text>
     </g>
   </g>
-  <g transform="translate(712 136)">
+  <g transform="translate(720 112)">
     <g class="pop" style="animation-delay:0.12s">
-    <rect width="232" height="190" rx="22" fill="#a5b4fc"/>
+    <rect width="244" height="190" rx="22" fill="#a5b4fc"/>
     <text x="26" y="40" class="label" fill="#0e0e11">ACTIVE DAYS</text>
-    <text x="24" y="128" class="big" font-size="57" fill="#0e0e11">1,622</text>
+    <text x="24" y="128" class="big" font-size="61" fill="#0e0e11">1,622</text>
     <text x="26" y="166" class="mid" fill="#0e0e11">355 in 2026</text>
     </g>
   </g>
-  <g transform="translate(960 136)">
+  <g transform="translate(980 112)">
     <g class="pop" style="animation-delay:0.16s">
     <rect width="200" height="190" rx="22" fill="#ffb340"/>
     <text x="26" y="40" class="label" fill="#0e0e11">BEST DAY</text>
     <text x="24" y="120" class="big" font-size="64" fill="#0e0e11">Wed</text>
-    <rect class="gy" style="animation-delay:0.30s" x="29.8" y="140.9" width="13.5" height="25.1" rx="3" fill="#0e0e11" fill-opacity="0.28"><title>Mon: 2,745</title></rect>
+    <rect class="gy" style="animation-delay:0.30s" x="29.8" y="140.9" width="13.5" height="25.1" rx="3" fill="#0e0e11" fill-opacity="0.28"><title>Mon: 2,748</title></rect>
     <rect class="gy" style="animation-delay:0.35s" x="50.9" y="141.0" width="13.5" height="25.0" rx="3" fill="#0e0e11" fill-opacity="0.28"><title>Tue: 2,732</title></rect>
     <rect class="gy" style="animation-delay:0.40s" x="72.1" y="138.0" width="13.5" height="28.0" rx="3" fill="#0e0e11" fill-opacity="1"><title>Wed: 3,060</title></rect>
     <rect class="gy" style="animation-delay:0.45s" x="93.2" y="138.3" width="13.5" height="27.7" rx="3" fill="#0e0e11" fill-opacity="0.28"><title>Thu: 3,028</title></rect>
@@ -73,85 +73,100 @@
     </g>
   </g>
 
-  <g transform="translate(40 342)">
+  <g transform="translate(20 318)">
     <g class="pop" style="animation-delay:0.24s">
-    <rect width="452" height="250" rx="22" fill="#ffffff"/>
+    <rect width="468" height="250" rx="22" fill="#ffffff"/>
     <text x="26" y="40" class="label" fill="#6b6b73">COMMITS PER YEAR</text>
-    <rect class="gy" style="animation-delay:0.20s" x="34.4" y="207.0" width="27.6" height="3.0" rx="4" fill="#dcdcd4"><title>2018: 18 commits</title></rect>
-    <text x="48.2" y="200.0" class="mono small" fill="#6b6b73" text-anchor="middle">18</text>
-    <text x="48.2" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'18</text>
-    <rect class="gy" style="animation-delay:0.25s" x="78.9" y="207.0" width="27.6" height="3.0" rx="4" fill="#dcdcd4"><title>2019: 22 commits</title></rect>
-    <text x="92.7" y="200.0" class="mono small" fill="#6b6b73" text-anchor="middle">22</text>
-    <text x="92.7" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'19</text>
-    <rect class="gy" style="animation-delay:0.30s" x="123.3" y="207.0" width="27.6" height="3.0" rx="4" fill="#dcdcd4"><title>2020: 78 commits</title></rect>
-    <text x="137.1" y="200.0" class="mono small" fill="#6b6b73" text-anchor="middle">78</text>
-    <text x="137.1" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'20</text>
-    <rect class="gy" style="animation-delay:0.35s" x="167.8" y="207.0" width="27.6" height="3.0" rx="4" fill="#dcdcd4"><title>2021: 80 commits</title></rect>
-    <text x="181.6" y="200.0" class="mono small" fill="#6b6b73" text-anchor="middle">80</text>
-    <text x="181.6" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'21</text>
-    <rect class="gy" style="animation-delay:0.40s" x="212.2" y="207.0" width="27.6" height="3.0" rx="4" fill="#dcdcd4"><title>2022: 68 commits</title></rect>
-    <text x="226.0" y="200.0" class="mono small" fill="#6b6b73" text-anchor="middle">68</text>
-    <text x="226.0" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'22</text>
-    <rect class="gy" style="animation-delay:0.45s" x="256.7" y="117.3" width="27.6" height="92.7" rx="4" fill="#a5b4fc"><title>2023: 2,882 commits</title></rect>
-    <text x="270.4" y="110.3" class="mono small" fill="#6b6b73" text-anchor="middle">2.9k</text>
-    <text x="270.4" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'23</text>
-    <rect class="gy" style="animation-delay:0.50s" x="301.1" y="134.3" width="27.6" height="75.7" rx="4" fill="#a5b4fc"><title>2024: 2,353 commits</title></rect>
-    <text x="314.9" y="127.3" class="mono small" fill="#6b6b73" text-anchor="middle">2.4k</text>
-    <text x="314.9" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'24</text>
-    <rect class="gy" style="animation-delay:0.55s" x="345.6" y="163.4" width="27.6" height="46.6" rx="4" fill="#a5b4fc"><title>2025: 1,448 commits</title></rect>
-    <text x="359.3" y="156.4" class="mono small" fill="#6b6b73" text-anchor="middle">1.4k</text>
-    <text x="359.3" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'25</text>
-    <rect class="gy" style="animation-delay:0.60s" x="390.0" y="74.0" width="27.6" height="136.0" rx="4" fill="#5eead4"><title>2026: 4,229 commits</title></rect>
-    <text x="403.8" y="67.0" class="mono small" fill="#6b6b73" text-anchor="middle">4.2k</text>
-    <text x="403.8" y="234" class="mono small" fill="#0e0e11" text-anchor="middle">'26</text>
+    <rect class="gy" style="animation-delay:0.20s" x="34.8" y="207.0" width="28.7" height="3.0" rx="4" fill="#dcdcd4"><title>2018: 18 commits</title></rect>
+    <text x="49.1" y="200.0" class="mono small" fill="#6b6b73" text-anchor="middle">18</text>
+    <text x="49.1" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'18</text>
+    <rect class="gy" style="animation-delay:0.25s" x="81.0" y="207.0" width="28.7" height="3.0" rx="4" fill="#dcdcd4"><title>2019: 22 commits</title></rect>
+    <text x="95.3" y="200.0" class="mono small" fill="#6b6b73" text-anchor="middle">22</text>
+    <text x="95.3" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'19</text>
+    <rect class="gy" style="animation-delay:0.30s" x="127.2" y="207.0" width="28.7" height="3.0" rx="4" fill="#dcdcd4"><title>2020: 78 commits</title></rect>
+    <text x="141.6" y="200.0" class="mono small" fill="#6b6b73" text-anchor="middle">78</text>
+    <text x="141.6" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'20</text>
+    <rect class="gy" style="animation-delay:0.35s" x="173.4" y="207.0" width="28.7" height="3.0" rx="4" fill="#dcdcd4"><title>2021: 80 commits</title></rect>
+    <text x="187.8" y="200.0" class="mono small" fill="#6b6b73" text-anchor="middle">80</text>
+    <text x="187.8" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'21</text>
+    <rect class="gy" style="animation-delay:0.40s" x="219.7" y="207.0" width="28.7" height="3.0" rx="4" fill="#dcdcd4"><title>2022: 68 commits</title></rect>
+    <text x="234.0" y="200.0" class="mono small" fill="#6b6b73" text-anchor="middle">68</text>
+    <text x="234.0" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'22</text>
+    <rect class="gy" style="animation-delay:0.45s" x="265.9" y="117.4" width="28.7" height="92.6" rx="4" fill="#a5b4fc"><title>2023: 2,882 commits</title></rect>
+    <text x="280.2" y="110.4" class="mono small" fill="#6b6b73" text-anchor="middle">2.9k</text>
+    <text x="280.2" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'23</text>
+    <rect class="gy" style="animation-delay:0.50s" x="312.1" y="134.4" width="28.7" height="75.6" rx="4" fill="#a5b4fc"><title>2024: 2,353 commits</title></rect>
+    <text x="326.4" y="127.4" class="mono small" fill="#6b6b73" text-anchor="middle">2.4k</text>
+    <text x="326.4" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'24</text>
+    <rect class="gy" style="animation-delay:0.55s" x="358.3" y="163.5" width="28.7" height="46.5" rx="4" fill="#a5b4fc"><title>2025: 1,448 commits</title></rect>
+    <text x="372.7" y="156.5" class="mono small" fill="#6b6b73" text-anchor="middle">1.4k</text>
+    <text x="372.7" y="234" class="mono small" fill="#6b6b73" text-anchor="middle">'25</text>
+    <rect class="gy" style="animation-delay:0.60s" x="404.6" y="74.0" width="28.7" height="136.0" rx="4" fill="#5eead4"><title>2026: 4,232 commits</title></rect>
+    <text x="418.9" y="67.0" class="mono small" fill="#6b6b73" text-anchor="middle">4.2k</text>
+    <text x="418.9" y="234" class="mono small" fill="#0e0e11" text-anchor="middle">'26</text>
     </g>
   </g>
-  <g transform="translate(508 342)">
+  <g transform="translate(504 318)">
     <g class="pop" style="animation-delay:0.28s">
-    <rect width="318" height="250" rx="22" fill="#ffffff"/>
+    <rect width="330" height="250" rx="22" fill="#ffffff"/>
     <text x="26" y="40" class="label" fill="#6b6b73">TOP REPOS · 2026</text>
     <text x="26" y="83" class="repo" fill="#6b6b73">🔒 private</text>
-    <rect class="gx" style="animation-delay:0.30s" x="156" y="72" width="96.0" height="12" rx="6" fill="#d7ff3c"><title>Private repository: 851 commits</title></rect>
-    <text x="260.0" y="83" class="mono small" fill="#6b6b73">851</text>
+    <rect class="gx" style="animation-delay:0.30s" x="156" y="72" width="108.0" height="12" rx="6" fill="#d7ff3c"><title>Private repository: 851 commits</title></rect>
+    <text x="272.0" y="83" class="mono small" fill="#6b6b73">851</text>
     <text x="26" y="115" class="repo" fill="#0e0e11">hunghg255</text>
-    <rect class="gx" style="animation-delay:0.36s" x="156" y="104" width="42.2" height="12" rx="6" fill="#5eead4"><title>hunghg255: 374 commits</title></rect>
-    <text x="206.2" y="115" class="mono small" fill="#6b6b73">374</text>
+    <rect class="gx" style="animation-delay:0.36s" x="156" y="104" width="47.6" height="12" rx="6" fill="#5eead4"><title>hunghg255: 375 commits</title></rect>
+    <text x="211.6" y="115" class="mono small" fill="#6b6b73">375</text>
     <text x="26" y="147" class="repo" fill="#0e0e11">auto-green</text>
-    <rect class="gx" style="animation-delay:0.42s" x="156" y="136" width="39.8" height="12" rx="6" fill="#a5b4fc"><title>auto-green: 353 commits</title></rect>
-    <text x="203.8" y="147" class="mono small" fill="#6b6b73">353</text>
+    <rect class="gx" style="animation-delay:0.42s" x="156" y="136" width="44.8" height="12" rx="6" fill="#a5b4fc"><title>auto-green: 353 commits</title></rect>
+    <text x="208.8" y="147" class="mono small" fill="#6b6b73">353</text>
     <text x="26" y="179" class="repo" fill="#6b6b73">🔒 private</text>
-    <rect class="gx" style="animation-delay:0.48s" x="156" y="168" width="32.3" height="12" rx="6" fill="#ffb340"><title>Private repository: 286 commits</title></rect>
-    <text x="196.3" y="179" class="mono small" fill="#6b6b73">286</text>
+    <rect class="gx" style="animation-delay:0.48s" x="156" y="168" width="36.3" height="12" rx="6" fill="#ffb340"><title>Private repository: 286 commits</title></rect>
+    <text x="200.3" y="179" class="mono small" fill="#6b6b73">286</text>
     <text x="26" y="211" class="repo" fill="#6b6b73">🔒 private</text>
-    <rect class="gx" style="animation-delay:0.54s" x="156" y="200" width="22.2" height="12" rx="6" fill="#60a5fa"><title>Private repository: 197 commits</title></rect>
-    <text x="186.2" y="211" class="mono small" fill="#6b6b73">197</text>
+    <rect class="gx" style="animation-delay:0.54s" x="156" y="200" width="25.0" height="12" rx="6" fill="#60a5fa"><title>Private repository: 197 commits</title></rect>
+    <text x="189.0" y="211" class="mono small" fill="#6b6b73">197</text>
     </g>
   </g>
-  <g transform="translate(842 342)">
+  <g transform="translate(850 318)">
     <g class="pop" style="animation-delay:0.32s">
-    <rect width="318" height="250" rx="22" fill="#ffffff"/>
+    <rect width="330" height="250" rx="22" fill="#ffffff"/>
     <text x="26" y="40" class="label" fill="#6b6b73">LANGUAGES · 2026</text>
-    <clipPath id="stack"><rect x="26" y="70" width="266" height="22" rx="11"/></clipPath>
+    <clipPath id="stack"><rect x="26" y="70" width="278" height="22" rx="11"/></clipPath>
     <g clip-path="url(#stack)">
-      <rect x="26.0" y="70" width="131.0" height="22" fill="#d7ff3c"><title>TypeScript: 2,082 commits</title></rect>
-      <rect x="157.0" y="70" width="44.3" height="22" fill="#5eead4"><title>JavaScript: 704 commits</title></rect>
-      <rect x="201.2" y="70" width="32.5" height="22" fill="#a5b4fc"><title>Go: 517 commits</title></rect>
-      <rect x="233.8" y="70" width="26.8" height="22" fill="#ffb340"><title>Zig: 426 commits</title></rect>
-      <rect x="260.6" y="70" width="3.6" height="22" fill="#60a5fa"><title>EJS: 57 commits</title></rect>
-      <rect x="264.1" y="70" width="27.9" height="22" fill="#8a8a93"><title>Other: 443 commits</title></rect>
+      <rect x="26.0" y="70" width="136.8" height="22" fill="#d7ff3c"><title>TypeScript: 2,082 commits</title></rect>
+      <rect x="162.8" y="70" width="46.3" height="22" fill="#5eead4"><title>JavaScript: 705 commits</title></rect>
+      <rect x="209.1" y="70" width="34.0" height="22" fill="#a5b4fc"><title>Go: 517 commits</title></rect>
+      <rect x="243.0" y="70" width="28.1" height="22" fill="#ffb340"><title>Zig: 428 commits</title></rect>
+      <rect x="271.2" y="70" width="3.7" height="22" fill="#60a5fa"><title>EJS: 57 commits</title></rect>
+      <rect x="274.9" y="70" width="29.1" height="22" fill="#8a8a93"><title>Other: 443 commits</title></rect>
     </g>
     <rect x="26" y="122" width="11" height="11" rx="3" fill="#d7ff3c"/>
     <text x="45" y="132" class="mono legend" fill="#0e0e11">TypeScript <tspan fill="#6b6b73">49%</tspan></text>
-    <rect x="159" y="122" width="11" height="11" rx="3" fill="#5eead4"/>
-    <text x="178" y="132" class="mono legend" fill="#0e0e11">JavaScript <tspan fill="#6b6b73">17%</tspan></text>
+    <rect x="165" y="122" width="11" height="11" rx="3" fill="#5eead4"/>
+    <text x="184" y="132" class="mono legend" fill="#0e0e11">JavaScript <tspan fill="#6b6b73">17%</tspan></text>
     <rect x="26" y="154" width="11" height="11" rx="3" fill="#a5b4fc"/>
     <text x="45" y="164" class="mono legend" fill="#0e0e11">Go <tspan fill="#6b6b73">12%</tspan></text>
-    <rect x="159" y="154" width="11" height="11" rx="3" fill="#ffb340"/>
-    <text x="178" y="164" class="mono legend" fill="#0e0e11">Zig <tspan fill="#6b6b73">10%</tspan></text>
+    <rect x="165" y="154" width="11" height="11" rx="3" fill="#ffb340"/>
+    <text x="184" y="164" class="mono legend" fill="#0e0e11">Zig <tspan fill="#6b6b73">10%</tspan></text>
     <rect x="26" y="186" width="11" height="11" rx="3" fill="#60a5fa"/>
     <text x="45" y="196" class="mono legend" fill="#0e0e11">EJS <tspan fill="#6b6b73">1%</tspan></text>
-    <rect x="159" y="186" width="11" height="11" rx="3" fill="#8a8a93"/>
-    <text x="178" y="196" class="mono legend" fill="#0e0e11">Other <tspan fill="#6b6b73">10%</tspan></text>
+    <rect x="165" y="186" width="11" height="11" rx="3" fill="#8a8a93"/>
+    <text x="184" y="196" class="mono legend" fill="#0e0e11">Other <tspan fill="#6b6b73">10%</tspan></text>
+    </g>
+  </g>
+  <g transform="translate(20 584)">
+    <g class="pop" style="animation-delay:0.36s">
+    <rect width="1160" height="140" rx="22" fill="#ffffff"/>
+    <text x="26" y="40" class="label" fill="#6b6b73">AI-ASSISTED · 2026</text>
+    <text x="24" y="114" class="big" font-size="72" fill="#0e0e11">9%</text>
+    <text x="206" y="90" class="mid" fill="#0e0e11">387 of</text>
+    <text x="206" y="112" class="mid" fill="#0e0e11">4,503 commits</text>
+    <clipPath id="ai-bar"><rect x="380" y="58" width="754" height="22" rx="11"/></clipPath>
+    <g clip-path="url(#ai-bar)">
+      <rect x="380.0" y="58" width="754.0" height="22" fill="#d7ff3c" stroke="#ffffff" stroke-width="2"><title>Claude: 387 commits</title></rect>
+    </g>
+    <rect x="380" y="100" width="11" height="11" rx="3" fill="#d7ff3c"/>
+    <text x="399" y="110" class="mono legend" fill="#0e0e11">Claude <tspan font-weight="700">387</tspan></text>
     </g>
   </g>
 </svg>
