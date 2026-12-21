@@ -1,6 +1,7 @@
 // Counts commits per year, from the year the GitHub account was created until
 // now, and draws them as an SVG bar chart in a light and a dark version. A
-// second card (habits-card.mjs) shows streaks and the busiest weekday.
+// second card (habits-card.mjs) shows streaks and the busiest weekday, a third
+// (review-card.mjs) this year's top repositories and languages.
 //
 //   GH_TOKEN=... node scripts/commit-stats.mjs
 //   COMMITS_JSON=sample.json node scripts/commit-stats.mjs   # render from a file
@@ -10,6 +11,7 @@
 
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { habits, renderHabits } from './habits-card.mjs'
+import { REVIEW_QUERY, renderReview, reviewData } from './review-card.mjs'
 
 const USER = 'hunghg255'
 const OUT_DIR = new URL('../assets/', import.meta.url)
@@ -55,8 +57,10 @@ async function fetchCounts() {
     parts.push(`y${year}: contributionsCollection(from: "${year}-01-01T00:00:00Z", to: "${to}") { totalCommitContributions contributionCalendar { weeks { contributionDays { date contributionCount } } } }`)
   }
   const data = await graphql(`{ user(login: "${USER}") { ${parts.join('\n')} } }`)
+  const review = await graphql(REVIEW_QUERY(USER, last, now.toISOString()))
   return {
     createdAt: user.createdAt,
+    review: reviewData(review, USER),
     years: Object.entries(data.user).map(([key, value]) => ({
       year: Number(key.slice(1)),
       commits: value.totalCommitContributions,
@@ -194,4 +198,12 @@ if (data.days) {
     await writeFile(new URL(`habits-${name}.svg`, OUT_DIR), renderHabits(h, theme, USER))
   }
   console.log(`streak ${h.current.length}, longest ${h.longest.length}, active ${h.active}, weekdays ${h.weekdays}`)
+}
+
+if (data.review) {
+  const year = data.years.at(-1).year
+  for (const [name, theme] of Object.entries(THEMES)) {
+    await writeFile(new URL(`review-${name}.svg`, OUT_DIR), renderReview(data.review, year, theme, USER))
+  }
+  console.log(data.review.slice(0, 5).map((r) => `${r.name ?? 'private'}: ${r.commits}`).join(', '))
 }
