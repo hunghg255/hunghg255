@@ -7,7 +7,7 @@ import { languages } from './review.mjs'
 import { aiTile } from './ai-tile.mjs'
 
 const W = 1200
-const PAD = 40
+const PAD = 20
 const GAP = 16
 
 // Tile colors stay the same in both themes; only the page around them changes.
@@ -144,7 +144,7 @@ export function renderCard({ createdAt, name, avatar, years, review, ai }, h, th
   const repos = [...(review ?? [])].sort((a, b) => b.commits - a.commits)
 
   const gridW = W - PAD * 2
-  const y1 = 136
+  const y1 = PAD + 72 + 20
   const r1 = 190
   const y2 = y1 + r1 + GAP
   const r2 = 250
@@ -153,10 +153,10 @@ export function renderCard({ createdAt, name, avatar, years, review, ai }, h, th
   const showAi = ai && ai.total > 0
   const H = (showAi ? y3 + r3 : y2 + r2) + PAD
   // Row 1: commits, streak, active days, best day. Row 2: years, repos, languages.
-  const w1 = [372, 268, 232]
+  const w1 = [388, 280, 244]
   w1.push(gridW - w1.reduce((a, b) => a + b, 0) - GAP * 3)
   const x1 = w1.map((_, i) => PAD + w1.slice(0, i).reduce((a, b) => a + b, 0) + GAP * i)
-  const wSide = 318
+  const wSide = 330
   const wYears = gridW - wSide * 2 - GAP * 2
   const xRepos = PAD + wYears + GAP
   const xLangs = xRepos + wSide + GAP
@@ -187,7 +187,7 @@ export function renderCard({ createdAt, name, avatar, years, review, ai }, h, th
     @keyframes pop { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { .gy, .gx, .pop { animation: none; } }
   </style>
-  <rect width="${W}" height="${H}" rx="28" fill="${p.bg}"/>
+  <rect width="${W}" height="${H}" rx="24" fill="${p.bg}"/>
 
   <g class="pop">
     <circle cx="${PAD + 36}" cy="${PAD + 36}" r="37" fill="${p.faint}"/>
