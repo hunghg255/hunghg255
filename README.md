@@ -33,9 +33,9 @@
 | [myconnection](https://github.com/hunghg255/myconnection) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myconnection?style=flat&label=stars&color=0a7bbb"> | SSH terminal and SFTP / SCP / FTP client for your VPS. |
 | [mydatabase](https://github.com/hunghg255/mydatabase) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/mydatabase?style=flat&label=stars&color=0a7bbb"> | Native database client with pure-Zig drivers. |
 | [myexplorer](https://github.com/hunghg255/myexplorer) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myexplorer?style=flat&label=stars&color=0a7bbb"> | Fast, native file explorer for Windows. |
+| [myobs](https://github.com/hunghg255/myobs) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myobs?style=flat&label=stars&color=0a7bbb"> |  |
 | [myport](https://github.com/hunghg255/myport) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myport?style=flat&label=stars&color=0a7bbb"> | See and manage the ports in use. |
 | [bm-relay](https://github.com/BM-Hospital/bm-relay) | <img alt="stars" src="https://img.shields.io/github/stars/BM-Hospital/bm-relay?style=flat&label=stars&color=0a7bbb"> | Desktop app for coding agents (Claude Code, Codex, Gemini CLI...) over ACP. |
-| [myobs](https://github.com/hunghg255/myobs) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/myobs?style=flat&label=stars&color=0a7bbb"> |  |
 | [notes-markdown](https://github.com/hunghg255/notes-markdown) | <img alt="stars" src="https://img.shields.io/github/stars/hunghg255/notes-markdown?style=flat&label=stars&color=0a7bbb"> | Local-first Markdown notes app, Obsidian-style. |
 
 ### ⚡ Libraries built with [napi-zig](https://github.com/hunghg255/napi-zig)
