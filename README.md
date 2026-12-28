@@ -51,24 +51,24 @@
 
 ### 📦 npm packages
 
-<img alt="daily downloads" src="https://img.shields.io/badge/daily-18.3k-0a7bbb?logo=npm"> <img alt="weekly downloads" src="https://img.shields.io/badge/weekly-163k-0a7bbb?logo=npm"> <img alt="monthly downloads" src="https://img.shields.io/badge/monthly-583.9k-0a7bbb?logo=npm"> <img alt="yearly downloads" src="https://img.shields.io/badge/yearly-7.3M-0a7bbb?logo=npm">
+<img alt="daily downloads" src="https://img.shields.io/badge/daily-10k-0a7bbb?logo=npm"> <img alt="weekly downloads" src="https://img.shields.io/badge/weekly-121.8k-0a7bbb?logo=npm"> <img alt="monthly downloads" src="https://img.shields.io/badge/monthly-594.9k-0a7bbb?logo=npm"> <img alt="yearly downloads" src="https://img.shields.io/badge/yearly-7.3M-0a7bbb?logo=npm">
 
 > Downloads across 146 packages. The 10 most downloaded last week ([all stats](https://npmstat.hunghg.me/)):
 
 | Package | Weekly downloads | Description |
 |---|---|---|
-| [`quill-resize-image`](https://www.npmjs.com/package/quill-resize-image) | <img alt="downloads" src="https://img.shields.io/badge/downloads-30.3k%2Fweek-4c1"> | A library resize image for Quill editor. |
-| [`reactjs-signal`](https://www.npmjs.com/package/reactjs-signal) | <img alt="downloads" src="https://img.shields.io/badge/downloads-27.7k%2Fweek-4c1"> | Share Store State with Signal Pattern |
-| [`easydrawer`](https://www.npmjs.com/package/easydrawer) | <img alt="downloads" src="https://img.shields.io/badge/downloads-26.5k%2Fweek-4c1"> |  |
-| [`reactjs-tiptap-editor`](https://www.npmjs.com/package/reactjs-tiptap-editor) | <img alt="downloads" src="https://img.shields.io/badge/downloads-24.6k%2Fweek-4c1"> | A modern WYSIWYG rich text editor based on tiptap and shadcn ui for React |
-| [`prism-code-editor-lightweight`](https://www.npmjs.com/package/prism-code-editor-lightweight) | <img alt="downloads" src="https://img.shields.io/badge/downloads-15.2k%2Fweek-4c1"> | Lightweight, extensible code editor component for the web using Prism |
-| [`reactjs-otp-input`](https://www.npmjs.com/package/reactjs-otp-input) | <img alt="downloads" src="https://img.shields.io/badge/downloads-12k%2Fweek-4c1"> | A fully customizable, one-time password input component for the web built with React |
-| [`floating-ui`](https://www.npmjs.com/package/floating-ui) | <img alt="downloads" src="https://img.shields.io/badge/downloads-7.5k%2Fweek-4c1"> | Easy Tooltips, dropdowns, menus & popovers using floating-ui |
-| [`git-scm-hooks`](https://www.npmjs.com/package/git-scm-hooks) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.2k%2Fweek-4c1"> | A script to verify the commit message format. |
-| [`unreadconfig`](https://www.npmjs.com/package/unreadconfig) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.2k%2Fweek-4c1"> | A tiny JavaScript library read config file |
-| [`contributorkit`](https://www.npmjs.com/package/contributorkit) | <img alt="downloads" src="https://img.shields.io/badge/downloads-2.1k%2Fweek-4c1"> | Toolkit for generating contributors images |
+| [`quill-resize-image`](https://www.npmjs.com/package/quill-resize-image) | <img alt="downloads" src="https://img.shields.io/badge/downloads-24.5k%2Fweek-4c1"> | A library resize image for Quill editor. |
+| [`reactjs-signal`](https://www.npmjs.com/package/reactjs-signal) | <img alt="downloads" src="https://img.shields.io/badge/downloads-23.4k%2Fweek-4c1"> | Share Store State with Signal Pattern |
+| [`easydrawer`](https://www.npmjs.com/package/easydrawer) | <img alt="downloads" src="https://img.shields.io/badge/downloads-22k%2Fweek-4c1"> |  |
+| [`reactjs-tiptap-editor`](https://www.npmjs.com/package/reactjs-tiptap-editor) | <img alt="downloads" src="https://img.shields.io/badge/downloads-21.9k%2Fweek-4c1"> | A modern WYSIWYG rich text editor based on tiptap and shadcn ui for React |
+| [`prism-code-editor-lightweight`](https://www.npmjs.com/package/prism-code-editor-lightweight) | <img alt="downloads" src="https://img.shields.io/badge/downloads-11.7k%2Fweek-4c1"> | Lightweight, extensible code editor component for the web using Prism |
+| [`floating-ui`](https://www.npmjs.com/package/floating-ui) | <img alt="downloads" src="https://img.shields.io/badge/downloads-5k%2Fweek-4c1"> | Easy Tooltips, dropdowns, menus & popovers using floating-ui |
+| [`reactjs-otp-input`](https://www.npmjs.com/package/reactjs-otp-input) | <img alt="downloads" src="https://img.shields.io/badge/downloads-3.8k%2Fweek-4c1"> | A fully customizable, one-time password input component for the web built with React |
+| [`bm-ui-sdk-core`](https://www.npmjs.com/package/bm-ui-sdk-core) | <img alt="downloads" src="https://img.shields.io/badge/downloads-1.3k%2Fweek-4c1"> | A library of behaviors to build your components. Made for agents. (bm-ui-sdk fork of @ui-sdk/core.) |
+| [`bm-ui-sdk-react`](https://www.npmjs.com/package/bm-ui-sdk-react) | <img alt="downloads" src="https://img.shields.io/badge/downloads-1.3k%2Fweek-4c1"> | UI SDK for React. (bm-ui-sdk fork of @ui-sdk/react.) |
+| [`git-scm-hooks`](https://www.npmjs.com/package/git-scm-hooks) | <img alt="downloads" src="https://img.shields.io/badge/downloads-762%2Fweek-4c1"> | A script to verify the commit message format. |
 
-<sub>Updated 2026-12-21, every Monday.</sub>
+<sub>Updated 2026-12-28, every Monday.</sub>
 <!-- projects:end -->
 
 <p align="center">
